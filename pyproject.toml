@@ -28,7 +28,7 @@ dependencies = [
 
 [project.optional-dependencies]
 server = ["fastapi>=0.110", "uvicorn>=0.27"]
-mcp = ["mcp>=1.9"]
+mcp = ["mcp>=2.0"]
 all = ["opet[server,mcp]"]
 
 [project.scripts]
