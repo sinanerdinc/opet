@@ -1,0 +1,330 @@
+[
+ {
+  "code": 1,
+  "name": "ADANA"
+ },
+ {
+  "code": 2,
+  "name": "ADIYAMAN"
+ },
+ {
+  "code": 3,
+  "name": "AFYONKARAHİSAR"
+ },
+ {
+  "code": 4,
+  "name": "AĞRI"
+ },
+ {
+  "code": 68,
+  "name": "AKSARAY"
+ },
+ {
+  "code": 5,
+  "name": "AMASYA"
+ },
+ {
+  "code": 6,
+  "name": "ANKARA"
+ },
+ {
+  "code": 7,
+  "name": "ANTALYA"
+ },
+ {
+  "code": 75,
+  "name": "ARDAHAN"
+ },
+ {
+  "code": 8,
+  "name": "ARTVİN"
+ },
+ {
+  "code": 9,
+  "name": "AYDIN"
+ },
+ {
+  "code": 10,
+  "name": "BALIKESİR"
+ },
+ {
+  "code": 74,
+  "name": "BARTIN"
+ },
+ {
+  "code": 72,
+  "name": "BATMAN"
+ },
+ {
+  "code": 69,
+  "name": "BAYBURT"
+ },
+ {
+  "code": 11,
+  "name": "BİLECİK"
+ },
+ {
+  "code": 12,
+  "name": "BİNGÖL"
+ },
+ {
+  "code": 13,
+  "name": "BİTLİS"
+ },
+ {
+  "code": 14,
+  "name": "BOLU"
+ },
+ {
+  "code": 15,
+  "name": "BURDUR"
+ },
+ {
+  "code": 16,
+  "name": "BURSA"
+ },
+ {
+  "code": 17,
+  "name": "ÇANAKKALE"
+ },
+ {
+  "code": 18,
+  "name": "ÇANKIRI"
+ },
+ {
+  "code": 19,
+  "name": "ÇORUM"
+ },
+ {
+  "code": 20,
+  "name": "DENİZLİ"
+ },
+ {
+  "code": 21,
+  "name": "DİYARBAKIR"
+ },
+ {
+  "code": 81,
+  "name": "DÜZCE"
+ },
+ {
+  "code": 22,
+  "name": "EDİRNE"
+ },
+ {
+  "code": 23,
+  "name": "ELAZIĞ"
+ },
+ {
+  "code": 24,
+  "name": "ERZİNCAN"
+ },
+ {
+  "code": 25,
+  "name": "ERZURUM"
+ },
+ {
+  "code": 26,
+  "name": "ESKİŞEHİR"
+ },
+ {
+  "code": 27,
+  "name": "GAZİANTEP"
+ },
+ {
+  "code": 28,
+  "name": "GİRESUN"
+ },
+ {
+  "code": 29,
+  "name": "GÜMÜŞHANE"
+ },
+ {
+  "code": 30,
+  "name": "HAKKARİ"
+ },
+ {
+  "code": 31,
+  "name": "HATAY"
+ },
+ {
+  "code": 76,
+  "name": "IĞDIR"
+ },
+ {
+  "code": 32,
+  "name": "ISPARTA"
+ },
+ {
+  "code": 34,
+  "name": "İSTANBUL ANADOLU"
+ },
+ {
+  "code": 934,
+  "name": "İSTANBUL AVRUPA"
+ },
+ {
+  "code": 35,
+  "name": "İZMİR"
+ },
+ {
+  "code": 46,
+  "name": "KAHRAMANMARAŞ"
+ },
+ {
+  "code": 78,
+  "name": "KARABÜK"
+ },
+ {
+  "code": 70,
+  "name": "KARAMAN"
+ },
+ {
+  "code": 36,
+  "name": "KARS"
+ },
+ {
+  "code": 37,
+  "name": "KASTAMONU"
+ },
+ {
+  "code": 38,
+  "name": "KAYSERİ"
+ },
+ {
+  "code": 71,
+  "name": "KIRIKKALE"
+ },
+ {
+  "code": 39,
+  "name": "KIRKLARELİ"
+ },
+ {
+  "code": 40,
+  "name": "KIRŞEHİR"
+ },
+ {
+  "code": 79,
+  "name": "KİLİS"
+ },
+ {
+  "code": 41,
+  "name": "KOCAELİ"
+ },
+ {
+  "code": 42,
+  "name": "KONYA"
+ },
+ {
+  "code": 43,
+  "name": "KÜTAHYA"
+ },
+ {
+  "code": 44,
+  "name": "MALATYA"
+ },
+ {
+  "code": 45,
+  "name": "MANİSA"
+ },
+ {
+  "code": 47,
+  "name": "MARDİN"
+ },
+ {
+  "code": 33,
+  "name": "MERSİN"
+ },
+ {
+  "code": 48,
+  "name": "MUĞLA"
+ },
+ {
+  "code": 49,
+  "name": "MUŞ"
+ },
+ {
+  "code": 50,
+  "name": "NEVŞEHİR"
+ },
+ {
+  "code": 51,
+  "name": "NİĞDE"
+ },
+ {
+  "code": 52,
+  "name": "ORDU"
+ },
+ {
+  "code": 80,
+  "name": "OSMANİYE"
+ },
+ {
+  "code": 53,
+  "name": "RİZE"
+ },
+ {
+  "code": 54,
+  "name": "SAKARYA"
+ },
+ {
+  "code": 55,
+  "name": "SAMSUN"
+ },
+ {
+  "code": 56,
+  "name": "SİİRT"
+ },
+ {
+  "code": 57,
+  "name": "SİNOP"
+ },
+ {
+  "code": 58,
+  "name": "SİVAS"
+ },
+ {
+  "code": 63,
+  "name": "ŞANLIURFA"
+ },
+ {
+  "code": 73,
+  "name": "ŞIRNAK"
+ },
+ {
+  "code": 59,
+  "name": "TEKİRDAĞ"
+ },
+ {
+  "code": 60,
+  "name": "TOKAT"
+ },
+ {
+  "code": 61,
+  "name": "TRABZON"
+ },
+ {
+  "code": 62,
+  "name": "TUNCELİ"
+ },
+ {
+  "code": 64,
+  "name": "UŞAK"
+ },
+ {
+  "code": 65,
+  "name": "VAN"
+ },
+ {
+  "code": 77,
+  "name": "YALOVA"
+ },
+ {
+  "code": 66,
+  "name": "YOZGAT"
+ },
+ {
+  "code": 67,
+  "name": "ZONGULDAK"
+ }
+]

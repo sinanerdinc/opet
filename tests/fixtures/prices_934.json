@@ -1,0 +1,1302 @@
+[
+ {
+  "provinceCode": 934,
+  "provinceName": "İSTANBUL AVRUPA",
+  "districtCode": "934021",
+  "districtName": "ARNAVUTKÖY",
+  "prices": [
+   {
+    "id": "fbb4cca2-f943-43d9-9739-ac720100bf26",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "amount": 75.04,
+    "productCode": "A100"
+   },
+   {
+    "id": "eee5638d-afbf-43b0-85a1-ac720100bf26",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "amount": 71.17,
+    "productCode": "A110"
+   },
+   {
+    "id": "8e9718ac-4ada-4154-9be0-ac720100bf26",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "amount": 89.19,
+    "productCode": "A121"
+   },
+   {
+    "id": "a57f54fd-1b96-43ba-8d8a-ac720100bf26",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "amount": 58.44,
+    "productCode": "A201"
+   },
+   {
+    "id": "42c33532-1643-4ab3-ab95-ac720100bf26",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "amount": 47.16,
+    "productCode": "A212"
+   },
+   {
+    "id": "6bcef540-4024-4453-ac3b-ac720100bf26",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "amount": 41.68,
+    "productCode": "A218"
+   }
+  ]
+ },
+ {
+  "provinceCode": 934,
+  "provinceName": "İSTANBUL AVRUPA",
+  "districtCode": "934010",
+  "districtName": "AVCILAR",
+  "prices": [
+   {
+    "id": "52353f16-9435-43f0-adee-ac720100bf28",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "amount": 75.04,
+    "productCode": "A100"
+   },
+   {
+    "id": "b2b6323e-b863-4106-9c7c-ac720100bf29",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "amount": 71.17,
+    "productCode": "A110"
+   },
+   {
+    "id": "2121cbc5-469d-47ba-8ba6-ac720100bf29",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "amount": 89.19,
+    "productCode": "A121"
+   },
+   {
+    "id": "fd0a3652-93f9-4e2e-b153-ac720100bf29",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "amount": 58.44,
+    "productCode": "A201"
+   },
+   {
+    "id": "5dbadaeb-112c-409c-a1f0-ac720100bf29",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "amount": 47.16,
+    "productCode": "A212"
+   },
+   {
+    "id": "c18c7b79-ad52-480a-8349-ac720100bf29",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "amount": 41.68,
+    "productCode": "A218"
+   }
+  ]
+ },
+ {
+  "provinceCode": 934,
+  "provinceName": "İSTANBUL AVRUPA",
+  "districtCode": "934003",
+  "districtName": "BAĞCILAR",
+  "prices": [
+   {
+    "id": "217bf965-aadf-4479-938b-ac720100bf2b",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "amount": 75.04,
+    "productCode": "A100"
+   },
+   {
+    "id": "a66f8d6b-48c6-4d12-a52a-ac720100bf2b",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "amount": 71.17,
+    "productCode": "A110"
+   },
+   {
+    "id": "751263b8-3e6d-46c4-86cf-ac720100bf2b",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "amount": 89.19,
+    "productCode": "A121"
+   },
+   {
+    "id": "d4e52faa-3e50-4a4c-9c0a-ac720100bf2b",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "amount": 58.44,
+    "productCode": "A201"
+   },
+   {
+    "id": "cd16996d-18d0-4626-99ec-ac720100bf2b",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "amount": 47.16,
+    "productCode": "A212"
+   },
+   {
+    "id": "ec916895-81b0-46fd-a22c-ac720100bf2b",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "amount": 41.68,
+    "productCode": "A218"
+   }
+  ]
+ },
+ {
+  "provinceCode": 934,
+  "provinceName": "İSTANBUL AVRUPA",
+  "districtCode": "934001",
+  "districtName": "BAHÇELİEVLER",
+  "prices": [
+   {
+    "id": "815eae13-a389-4e21-a80e-ac720100bf2c",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "amount": 75.04,
+    "productCode": "A100"
+   },
+   {
+    "id": "64c2d0d3-19ec-4db6-bc34-ac720100bf2c",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "amount": 71.17,
+    "productCode": "A110"
+   },
+   {
+    "id": "b76cf3ef-e42d-4ebc-ac6d-ac720100bf2c",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "amount": 89.19,
+    "productCode": "A121"
+   },
+   {
+    "id": "468ce8a6-a183-4dfa-ba61-ac720100bf2c",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "amount": 58.44,
+    "productCode": "A201"
+   },
+   {
+    "id": "8896d6c4-5212-47e0-98c8-ac720100bf2c",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "amount": 47.16,
+    "productCode": "A212"
+   },
+   {
+    "id": "562ae9c5-5aa7-44f9-bbcb-ac720100bf2c",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "amount": 41.68,
+    "productCode": "A218"
+   }
+  ]
+ },
+ {
+  "provinceCode": 934,
+  "provinceName": "İSTANBUL AVRUPA",
+  "districtCode": "934012",
+  "districtName": "BAKIRKÖY",
+  "prices": [
+   {
+    "id": "f448a4f6-ac67-454e-826a-ac720100bf2c",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "amount": 75.04,
+    "productCode": "A100"
+   },
+   {
+    "id": "90b49ab2-9ab5-43c5-a115-ac720100bf2c",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "amount": 71.17,
+    "productCode": "A110"
+   },
+   {
+    "id": "f64a041a-560e-42d6-b224-ac720100bf2c",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "amount": 89.19,
+    "productCode": "A121"
+   },
+   {
+    "id": "1ef6198f-eb4d-4968-a795-ac720100bf2c",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "amount": 58.44,
+    "productCode": "A201"
+   },
+   {
+    "id": "74c3e1b4-3f65-4906-8ed9-ac720100bf2c",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "amount": 47.16,
+    "productCode": "A212"
+   },
+   {
+    "id": "53e99d37-49a7-4019-ade2-ac720100bf2c",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "amount": 41.68,
+    "productCode": "A218"
+   }
+  ]
+ },
+ {
+  "provinceCode": 934,
+  "provinceName": "İSTANBUL AVRUPA",
+  "districtCode": "934022",
+  "districtName": "BAŞAKŞEHİR",
+  "prices": [
+   {
+    "id": "f64f87f2-4b77-4ead-877b-ac720100bf2d",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "amount": 75.04,
+    "productCode": "A100"
+   },
+   {
+    "id": "6c0f85f5-657d-48a3-953a-ac720100bf2d",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "amount": 71.17,
+    "productCode": "A110"
+   },
+   {
+    "id": "3ddfc032-a304-4226-8482-ac720100bf2d",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "amount": 89.19,
+    "productCode": "A121"
+   },
+   {
+    "id": "0be7d936-281f-497b-9b5f-ac720100bf2d",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "amount": 58.44,
+    "productCode": "A201"
+   },
+   {
+    "id": "ade12310-7b6f-4f98-a9d2-ac720100bf2d",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "amount": 47.16,
+    "productCode": "A212"
+   },
+   {
+    "id": "3f433fe8-1fb8-4244-ab67-ac720100bf2d",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "amount": 41.68,
+    "productCode": "A218"
+   }
+  ]
+ },
+ {
+  "provinceCode": 934,
+  "provinceName": "İSTANBUL AVRUPA",
+  "districtCode": "934014",
+  "districtName": "BAYRAMPAŞA",
+  "prices": [
+   {
+    "id": "2993ab61-071e-4573-a8e1-ac720100bf2f",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "amount": 75.04,
+    "productCode": "A100"
+   },
+   {
+    "id": "d086fc83-0e3e-49ef-8f03-ac720100bf2f",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "amount": 71.17,
+    "productCode": "A110"
+   },
+   {
+    "id": "c0ba00f7-4f2c-45aa-a59b-ac720100bf2f",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "amount": 89.19,
+    "productCode": "A121"
+   },
+   {
+    "id": "62df2402-9b60-49dd-944a-ac720100bf2f",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "amount": 58.44,
+    "productCode": "A201"
+   },
+   {
+    "id": "a922c939-a70d-4016-bac4-ac720100bf2f",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "amount": 47.16,
+    "productCode": "A212"
+   },
+   {
+    "id": "42e23ed3-c6df-48ae-b356-ac720100bf2f",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "amount": 41.68,
+    "productCode": "A218"
+   }
+  ]
+ },
+ {
+  "provinceCode": 934,
+  "provinceName": "İSTANBUL AVRUPA",
+  "districtCode": "934015",
+  "districtName": "BEŞİKTAŞ",
+  "prices": [
+   {
+    "id": "f456e682-6ed0-4347-8ec0-ac720100bf30",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "amount": 75.04,
+    "productCode": "A100"
+   },
+   {
+    "id": "c03c3de7-e678-4ccf-ac64-ac720100bf30",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "amount": 71.17,
+    "productCode": "A110"
+   },
+   {
+    "id": "b2c79ee9-84ff-4dcf-8792-ac720100bf30",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "amount": 89.19,
+    "productCode": "A121"
+   },
+   {
+    "id": "59ebc30e-20e0-47eb-8088-ac720100bf31",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "amount": 58.44,
+    "productCode": "A201"
+   },
+   {
+    "id": "e4f7d47e-4fae-4e26-ae5d-ac720100bf31",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "amount": 47.16,
+    "productCode": "A212"
+   },
+   {
+    "id": "11e4fc1a-269d-4501-9393-ac720100bf31",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "amount": 41.68,
+    "productCode": "A218"
+   }
+  ]
+ },
+ {
+  "provinceCode": 934,
+  "provinceName": "İSTANBUL AVRUPA",
+  "districtCode": "934023",
+  "districtName": "BEYLİKDÜZÜ",
+  "prices": [
+   {
+    "id": "23f3859f-32ad-4974-9713-ac720100bf33",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "amount": 75.04,
+    "productCode": "A100"
+   },
+   {
+    "id": "fdae7ea5-646a-4627-a2a6-ac720100bf34",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "amount": 71.17,
+    "productCode": "A110"
+   },
+   {
+    "id": "b2a94979-7cd0-474e-986c-ac720100bf34",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "amount": 89.19,
+    "productCode": "A121"
+   },
+   {
+    "id": "848e8ce2-c205-4e86-b998-ac720100bf34",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "amount": 58.44,
+    "productCode": "A201"
+   },
+   {
+    "id": "d2fe8a1d-61b7-4d44-bd7c-ac720100bf34",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "amount": 47.16,
+    "productCode": "A212"
+   },
+   {
+    "id": "e7c49073-6455-4d2c-9811-ac720100bf34",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "amount": 41.68,
+    "productCode": "A218"
+   }
+  ]
+ },
+ {
+  "provinceCode": 934,
+  "provinceName": "İSTANBUL AVRUPA",
+  "districtCode": "934016",
+  "districtName": "BEYOĞLU",
+  "prices": [
+   {
+    "id": "b7a99ddb-9865-476a-9779-ac720100bf35",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "amount": 75.04,
+    "productCode": "A100"
+   },
+   {
+    "id": "5a311477-f0c6-4023-95fd-ac720100bf35",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "amount": 71.17,
+    "productCode": "A110"
+   },
+   {
+    "id": "0d22eb90-6eda-460c-ad10-ac720100bf35",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "amount": 89.19,
+    "productCode": "A121"
+   },
+   {
+    "id": "e59d0061-cb6b-4780-bc63-ac720100bf35",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "amount": 58.44,
+    "productCode": "A201"
+   },
+   {
+    "id": "4dfcf345-5de7-4684-a3db-ac720100bf35",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "amount": 47.16,
+    "productCode": "A212"
+   },
+   {
+    "id": "139087ed-d0ef-4dfd-a3dc-ac720100bf35",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "amount": 41.68,
+    "productCode": "A218"
+   }
+  ]
+ },
+ {
+  "provinceCode": 934,
+  "provinceName": "İSTANBUL AVRUPA",
+  "districtCode": "934002",
+  "districtName": "BÜYÜKÇEKMECE",
+  "prices": [
+   {
+    "id": "068bd80e-70c0-41f0-8ebb-ac720100bf44",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "amount": 75.04,
+    "productCode": "A100"
+   },
+   {
+    "id": "8f18abff-780f-4669-af0e-ac720100bf45",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "amount": 71.17,
+    "productCode": "A110"
+   },
+   {
+    "id": "53ff0aea-d16c-4a45-9f8d-ac720100bf44",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "amount": 89.19,
+    "productCode": "A121"
+   },
+   {
+    "id": "c73a3ed7-e816-4e07-9e2c-ac720100bf45",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "amount": 58.44,
+    "productCode": "A201"
+   },
+   {
+    "id": "1008f5dd-cef6-49cd-981a-ac720100bf45",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "amount": 47.16,
+    "productCode": "A212"
+   },
+   {
+    "id": "d5d7e58e-c3e1-4f7c-915f-ac720100bf45",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "amount": 41.68,
+    "productCode": "A218"
+   }
+  ]
+ },
+ {
+  "provinceCode": 934,
+  "provinceName": "İSTANBUL AVRUPA",
+  "districtCode": "934017",
+  "districtName": "ÇATALCA",
+  "prices": [
+   {
+    "id": "7a61b0b1-498d-4214-b82d-ac720100bf4c",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "amount": 75.04,
+    "productCode": "A100"
+   },
+   {
+    "id": "bb52cf1f-b6ec-4933-b720-ac720100bf4c",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "amount": 71.17,
+    "productCode": "A110"
+   },
+   {
+    "id": "87f8fb3e-dee0-4576-85ba-ac720100bf4c",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "amount": 89.19,
+    "productCode": "A121"
+   },
+   {
+    "id": "57b8e34f-c694-4c12-93ce-ac720100bf4c",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "amount": 58.44,
+    "productCode": "A201"
+   },
+   {
+    "id": "9a845dfb-bd7e-40a2-a7a4-ac720100bf4c",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "amount": 47.16,
+    "productCode": "A212"
+   },
+   {
+    "id": "4801f57c-3674-4949-b8f1-ac720100bf4c",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "amount": 41.68,
+    "productCode": "A218"
+   }
+  ]
+ },
+ {
+  "provinceCode": 934,
+  "provinceName": "İSTANBUL AVRUPA",
+  "districtCode": "934005",
+  "districtName": "ESENLER",
+  "prices": [
+   {
+    "id": "ca59af90-72bd-4b07-a62b-ac720100bf88",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "amount": 75.04,
+    "productCode": "A100"
+   },
+   {
+    "id": "bf195600-52ef-46f9-861b-ac720100bf88",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "amount": 71.17,
+    "productCode": "A110"
+   },
+   {
+    "id": "2ed43a6b-5d20-43c7-bd0b-ac720100bf88",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "amount": 89.19,
+    "productCode": "A121"
+   },
+   {
+    "id": "4d37e1f8-c85d-4872-978d-ac720100bf88",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "amount": 58.44,
+    "productCode": "A201"
+   },
+   {
+    "id": "7c1ac04a-4138-4273-9fc7-ac720100bf88",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "amount": 47.16,
+    "productCode": "A212"
+   },
+   {
+    "id": "2de4f620-22eb-4a1c-8fee-ac720100bf88",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "amount": 41.68,
+    "productCode": "A218"
+   }
+  ]
+ },
+ {
+  "provinceCode": 934,
+  "provinceName": "İSTANBUL AVRUPA",
+  "districtCode": "934024",
+  "districtName": "ESENYURT",
+  "prices": [
+   {
+    "id": "7411d26e-50a9-4977-8af5-ac720100bf88",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "amount": 75.04,
+    "productCode": "A100"
+   },
+   {
+    "id": "543537a9-f789-4314-89d2-ac720100bf89",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "amount": 71.17,
+    "productCode": "A110"
+   },
+   {
+    "id": "2106e310-59ee-439d-a536-ac720100bf89",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "amount": 89.19,
+    "productCode": "A121"
+   },
+   {
+    "id": "d66cd966-2924-40be-adc9-ac720100bf89",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "amount": 58.44,
+    "productCode": "A201"
+   },
+   {
+    "id": "5ce6bcb0-f123-4b4e-95d6-ac720100bf89",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "amount": 47.16,
+    "productCode": "A212"
+   },
+   {
+    "id": "5f09ad5a-19d2-4b3a-a249-ac720100bf89",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "amount": 41.68,
+    "productCode": "A218"
+   }
+  ]
+ },
+ {
+  "provinceCode": 934,
+  "provinceName": "İSTANBUL AVRUPA",
+  "districtCode": "934011",
+  "districtName": "EYÜPSULTAN",
+  "prices": [
+   {
+    "id": "99dbddfc-79d9-4b1f-8c9f-ac720100bf8c",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "amount": 75.04,
+    "productCode": "A100"
+   },
+   {
+    "id": "22dffd51-d604-4197-9e9c-ac720100bf8c",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "amount": 71.17,
+    "productCode": "A110"
+   },
+   {
+    "id": "593bffe7-7a10-447f-91f7-ac720100bf8c",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "amount": 89.19,
+    "productCode": "A121"
+   },
+   {
+    "id": "8117bdb4-1123-402e-9bda-ac720100bf8c",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "amount": 58.44,
+    "productCode": "A201"
+   },
+   {
+    "id": "874b0d1a-d10b-4394-9ae7-ac720100bf8c",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "amount": 47.16,
+    "productCode": "A212"
+   },
+   {
+    "id": "f0ad215b-4eb9-46c7-96f3-ac720100bf8c",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "amount": 41.68,
+    "productCode": "A218"
+   }
+  ]
+ },
+ {
+  "provinceCode": 934,
+  "provinceName": "İSTANBUL AVRUPA",
+  "districtCode": "934013",
+  "districtName": "FATİH",
+  "prices": [
+   {
+    "id": "cee0f1b5-db3d-4642-8410-ac720100bf8e",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "amount": 75.04,
+    "productCode": "A100"
+   },
+   {
+    "id": "caa22ea8-2e71-4803-b77a-ac720100bf8e",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "amount": 71.17,
+    "productCode": "A110"
+   },
+   {
+    "id": "8b0dc805-8aea-40d6-847d-ac720100bf8e",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "amount": 89.19,
+    "productCode": "A121"
+   },
+   {
+    "id": "0f6976d7-4cad-4b7b-a04a-ac720100bf8e",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "amount": 58.44,
+    "productCode": "A201"
+   },
+   {
+    "id": "bf4c9996-28dd-42c2-9704-ac720100bf8e",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "amount": 47.16,
+    "productCode": "A212"
+   },
+   {
+    "id": "2a249277-5ebf-434b-801c-ac720100bf8e",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "amount": 41.68,
+    "productCode": "A218"
+   }
+  ]
+ },
+ {
+  "provinceCode": 934,
+  "provinceName": "İSTANBUL AVRUPA",
+  "districtCode": "934007",
+  "districtName": "GAZİOSMANPAŞA",
+  "prices": [
+   {
+    "id": "564bec98-0d95-420c-8dc0-ac720100bf93",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "amount": 75.04,
+    "productCode": "A100"
+   },
+   {
+    "id": "ae059b1f-c0c0-408f-b7be-ac720100bf93",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "amount": 71.17,
+    "productCode": "A110"
+   },
+   {
+    "id": "28dacfd4-5314-4621-84d1-ac720100bf93",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "amount": 89.19,
+    "productCode": "A121"
+   },
+   {
+    "id": "f65b2047-fad4-49b8-baa9-ac720100bf94",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "amount": 58.44,
+    "productCode": "A201"
+   },
+   {
+    "id": "c8f31df1-ed3f-41af-ac8f-ac720100bf93",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "amount": 47.16,
+    "productCode": "A212"
+   },
+   {
+    "id": "33110532-eb38-4808-acfc-ac720100bf93",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "amount": 41.68,
+    "productCode": "A218"
+   }
+  ]
+ },
+ {
+  "provinceCode": 934,
+  "provinceName": "İSTANBUL AVRUPA",
+  "districtCode": "934025",
+  "districtName": "GÜNGÖREN",
+  "prices": [
+   {
+    "id": "3924ea3e-187d-446d-bb31-ac720100bfa9",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "amount": 75.04,
+    "productCode": "A100"
+   },
+   {
+    "id": "5e29a3fb-41b7-4d9e-8420-ac720100bfa9",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "amount": 71.17,
+    "productCode": "A110"
+   },
+   {
+    "id": "4ba8fcc2-0cb1-44c3-aa24-ac720100bfa9",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "amount": 89.19,
+    "productCode": "A121"
+   },
+   {
+    "id": "5ec2ed82-f1c3-4ea6-8125-ac720100bfa9",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "amount": 58.44,
+    "productCode": "A201"
+   },
+   {
+    "id": "fe72c946-ed50-432d-be67-ac720100bfa9",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "amount": 47.16,
+    "productCode": "A212"
+   },
+   {
+    "id": "f2dbd430-251c-4b50-8423-ac720100bfa9",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "amount": 41.68,
+    "productCode": "A218"
+   }
+  ]
+ },
+ {
+  "provinceCode": 934,
+  "provinceName": "İSTANBUL AVRUPA",
+  "districtCode": "934018",
+  "districtName": "KAĞITHANE",
+  "prices": [
+   {
+    "id": "04b1fb03-1f4d-4053-af98-ac720100bfd1",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "amount": 75.04,
+    "productCode": "A100"
+   },
+   {
+    "id": "104c7933-b730-4e2e-bb46-ac720100bfd1",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "amount": 71.17,
+    "productCode": "A110"
+   },
+   {
+    "id": "eaf78be4-f25e-41cd-8cf3-ac720100bfd1",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "amount": 89.19,
+    "productCode": "A121"
+   },
+   {
+    "id": "7c57a08b-e6bc-47b3-b3fa-ac720100bfd2",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "amount": 58.44,
+    "productCode": "A201"
+   },
+   {
+    "id": "4db27305-d484-49cc-b0da-ac720100bfd2",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "amount": 47.16,
+    "productCode": "A212"
+   },
+   {
+    "id": "f7faec99-f449-4cc9-8b26-ac720100bfd2",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "amount": 41.68,
+    "productCode": "A218"
+   }
+  ]
+ },
+ {
+  "provinceCode": 934,
+  "provinceName": "İSTANBUL AVRUPA",
+  "districtCode": "934008",
+  "districtName": "KÜÇÜKÇEKMECE",
+  "prices": [
+   {
+    "id": "08f82a52-2f62-4696-8b1a-ac720100c000",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "amount": 75.04,
+    "productCode": "A100"
+   },
+   {
+    "id": "2c9424d9-360d-459c-83fa-ac720100c000",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "amount": 71.17,
+    "productCode": "A110"
+   },
+   {
+    "id": "3db7f04a-ae46-49e0-9b3f-ac720100c000",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "amount": 89.19,
+    "productCode": "A121"
+   },
+   {
+    "id": "1c8fe579-fce3-4595-99e8-ac720100c000",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "amount": 58.44,
+    "productCode": "A201"
+   },
+   {
+    "id": "69d22453-6f6b-4ce0-addb-ac720100c000",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "amount": 47.16,
+    "productCode": "A212"
+   },
+   {
+    "id": "fc72c146-5eb9-4ab2-987f-ac720100c000",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "amount": 41.68,
+    "productCode": "A218"
+   }
+  ]
+ },
+ {
+  "provinceCode": 934,
+  "provinceName": "İSTANBUL AVRUPA",
+  "districtCode": "934004",
+  "districtName": "MERKEZ",
+  "prices": [
+   {
+    "id": "729f15e8-c582-4197-bc9f-ac720100c018",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "amount": 75.04,
+    "productCode": "A100"
+   },
+   {
+    "id": "e2e735dc-829e-4b76-bd3e-ac720100c018",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "amount": 71.17,
+    "productCode": "A110"
+   },
+   {
+    "id": "8dee2e60-f49c-42b0-81af-ac720100c018",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "amount": 89.19,
+    "productCode": "A121"
+   },
+   {
+    "id": "ae4960f5-3c29-4c7a-8e94-ac720100c019",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "amount": 58.44,
+    "productCode": "A201"
+   },
+   {
+    "id": "ca13bcd9-79dd-4d13-b519-ac720100c018",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "amount": 47.16,
+    "productCode": "A212"
+   },
+   {
+    "id": "6df7b1ae-3748-4ff1-a52c-ac720100c018",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "amount": 41.68,
+    "productCode": "A218"
+   }
+  ]
+ },
+ {
+  "provinceCode": 934,
+  "provinceName": "İSTANBUL AVRUPA",
+  "districtCode": "934026",
+  "districtName": "SARIYER",
+  "prices": [
+   {
+    "id": "6b0fc24c-346f-4fe7-bbe4-ac720100c075",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "amount": 75.04,
+    "productCode": "A100"
+   },
+   {
+    "id": "5cf4a62f-5004-474d-9ac0-ac720100c076",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "amount": 71.17,
+    "productCode": "A110"
+   },
+   {
+    "id": "061651e8-2120-4e74-ae9c-ac720100c076",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "amount": 89.19,
+    "productCode": "A121"
+   },
+   {
+    "id": "2b3e4429-b6d5-4f4f-8843-ac720100c076",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "amount": 58.44,
+    "productCode": "A201"
+   },
+   {
+    "id": "5f5880a8-216a-4dc5-ae62-ac720100c076",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "amount": 47.16,
+    "productCode": "A212"
+   },
+   {
+    "id": "c9073599-8d22-46b5-9fbd-ac720100c076",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "amount": 41.68,
+    "productCode": "A218"
+   }
+  ]
+ },
+ {
+  "provinceCode": 934,
+  "provinceName": "İSTANBUL AVRUPA",
+  "districtCode": "934006",
+  "districtName": "SİLİVRİ",
+  "prices": [
+   {
+    "id": "386105d7-9880-4c3f-86d5-ac720100c087",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "amount": 75.04,
+    "productCode": "A100"
+   },
+   {
+    "id": "5c632e69-3e00-486c-bc93-ac720100c087",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "amount": 71.17,
+    "productCode": "A110"
+   },
+   {
+    "id": "b0e24f79-c0c0-4ded-86c0-ac720100c087",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "amount": 89.19,
+    "productCode": "A121"
+   },
+   {
+    "id": "0e338e7d-1ee9-49a2-8024-ac720100c087",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "amount": 58.44,
+    "productCode": "A201"
+   },
+   {
+    "id": "fbe16c3d-e45c-4ef8-85d8-ac720100c087",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "amount": 47.16,
+    "productCode": "A212"
+   },
+   {
+    "id": "ebc8702a-2426-4ee2-81ca-ac720100c087",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "amount": 41.68,
+    "productCode": "A218"
+   }
+  ]
+ },
+ {
+  "provinceCode": 934,
+  "provinceName": "İSTANBUL AVRUPA",
+  "districtCode": "934009",
+  "districtName": "ŞİŞLİ",
+  "prices": [
+   {
+    "id": "d5761b25-27b1-4e74-ba5d-ac720100c08b",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "amount": 75.04,
+    "productCode": "A100"
+   },
+   {
+    "id": "df847665-efef-4ba2-be4a-ac720100c08b",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "amount": 71.17,
+    "productCode": "A110"
+   },
+   {
+    "id": "032753a4-426c-40ee-b992-ac720100c08b",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "amount": 89.19,
+    "productCode": "A121"
+   },
+   {
+    "id": "5859fee2-5e0c-4d99-9387-ac720100c08c",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "amount": 58.44,
+    "productCode": "A201"
+   },
+   {
+    "id": "7efb547a-509e-4259-ac6e-ac720100c08c",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "amount": 47.16,
+    "productCode": "A212"
+   },
+   {
+    "id": "9de05c6e-ce4d-41fc-9a76-ac720100c08c",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "amount": 41.68,
+    "productCode": "A218"
+   }
+  ]
+ },
+ {
+  "provinceCode": 934,
+  "provinceName": "İSTANBUL AVRUPA",
+  "districtCode": "934020",
+  "districtName": "SULTANGAZİ",
+  "prices": [
+   {
+    "id": "b7dfa413-7456-47b2-9e51-ac720100c099",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "amount": 75.04,
+    "productCode": "A100"
+   },
+   {
+    "id": "ffcf5c23-7ae3-4841-b07b-ac720100c09a",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "amount": 71.17,
+    "productCode": "A110"
+   },
+   {
+    "id": "177ddd03-6a22-4eab-90f8-ac720100c09a",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "amount": 89.19,
+    "productCode": "A121"
+   },
+   {
+    "id": "84de413f-0256-422e-bd6f-ac720100c09a",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "amount": 58.44,
+    "productCode": "A201"
+   },
+   {
+    "id": "c5b49909-a4d5-4194-962b-ac720100c09a",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "amount": 47.16,
+    "productCode": "A212"
+   },
+   {
+    "id": "adce85a4-2399-4a9b-ba48-ac720100c09a",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "amount": 41.68,
+    "productCode": "A218"
+   }
+  ]
+ },
+ {
+  "provinceCode": 934,
+  "provinceName": "İSTANBUL AVRUPA",
+  "districtCode": "934019",
+  "districtName": "ZEYTİNBURNU",
+  "prices": [
+   {
+    "id": "125f409f-6ffb-4e60-b1c5-ac720100c0d1",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "amount": 75.04,
+    "productCode": "A100"
+   },
+   {
+    "id": "63e10ec4-8478-4e8a-b62d-ac720100c0d1",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "amount": 71.17,
+    "productCode": "A110"
+   },
+   {
+    "id": "a0eeecc1-d563-487a-b38d-ac720100c0d1",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "amount": 89.19,
+    "productCode": "A121"
+   },
+   {
+    "id": "b5fb19fa-a696-48cb-b0ed-ac720100c0d2",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "amount": 58.44,
+    "productCode": "A201"
+   },
+   {
+    "id": "2fcb5861-55a2-4b5a-abc1-ac720100c0d2",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "amount": 47.16,
+    "productCode": "A212"
+   },
+   {
+    "id": "5bd9c4f6-08d5-4f28-83e1-ac720100c0d2",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "amount": 41.68,
+    "productCode": "A218"
+   }
+  ]
+ }
+]

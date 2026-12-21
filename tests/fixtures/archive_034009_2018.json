@@ -1,0 +1,4916 @@
+[
+ {
+  "day": "2018-01-01T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-01-01T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 5.59
+   },
+   {
+    "priceDate": "2018-01-01T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-01-01T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.08
+   },
+   {
+    "priceDate": "2018-01-01T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 4.31
+   },
+   {
+    "priceDate": "2018-01-01T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 2.83
+   },
+   {
+    "priceDate": "2018-01-01T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.47
+   },
+   {
+    "priceDate": "2018-01-01T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.07
+   }
+  ]
+ },
+ {
+  "day": "2018-01-06T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-01-06T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 5.59
+   },
+   {
+    "priceDate": "2018-01-06T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-01-06T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.17
+   },
+   {
+    "priceDate": "2018-01-06T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 4.31
+   },
+   {
+    "priceDate": "2018-01-06T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 2.83
+   },
+   {
+    "priceDate": "2018-01-06T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.47
+   },
+   {
+    "priceDate": "2018-01-06T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.07
+   }
+  ]
+ },
+ {
+  "day": "2018-01-09T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-01-09T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 5.59
+   },
+   {
+    "priceDate": "2018-01-09T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-01-09T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.17
+   },
+   {
+    "priceDate": "2018-01-09T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 4.31
+   },
+   {
+    "priceDate": "2018-01-09T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 2.88
+   },
+   {
+    "priceDate": "2018-01-09T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.51
+   },
+   {
+    "priceDate": "2018-01-09T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.13
+   }
+  ]
+ },
+ {
+  "day": "2018-01-12T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-01-12T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 5.59
+   },
+   {
+    "priceDate": "2018-01-12T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-01-12T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.17
+   },
+   {
+    "priceDate": "2018-01-12T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 4.43
+   },
+   {
+    "priceDate": "2018-01-12T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 2.88
+   },
+   {
+    "priceDate": "2018-01-12T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.51
+   },
+   {
+    "priceDate": "2018-01-12T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.13
+   }
+  ]
+ },
+ {
+  "day": "2018-01-16T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-01-16T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 5.68
+   },
+   {
+    "priceDate": "2018-01-16T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-01-16T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.17
+   },
+   {
+    "priceDate": "2018-01-16T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 4.43
+   },
+   {
+    "priceDate": "2018-01-16T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 2.88
+   },
+   {
+    "priceDate": "2018-01-16T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.51
+   },
+   {
+    "priceDate": "2018-01-16T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.13
+   }
+  ]
+ },
+ {
+  "day": "2018-01-25T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-01-25T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 5.8
+   },
+   {
+    "priceDate": "2018-01-25T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-01-25T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.17
+   },
+   {
+    "priceDate": "2018-01-25T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 4.43
+   },
+   {
+    "priceDate": "2018-01-25T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 2.88
+   },
+   {
+    "priceDate": "2018-01-25T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.51
+   },
+   {
+    "priceDate": "2018-01-25T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.13
+   }
+  ]
+ },
+ {
+  "day": "2018-02-09T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-02-09T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 5.65
+   },
+   {
+    "priceDate": "2018-02-09T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-02-09T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.17
+   },
+   {
+    "priceDate": "2018-02-09T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 4.43
+   },
+   {
+    "priceDate": "2018-02-09T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 2.88
+   },
+   {
+    "priceDate": "2018-02-09T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.51
+   },
+   {
+    "priceDate": "2018-02-09T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.13
+   }
+  ]
+ },
+ {
+  "day": "2018-02-10T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-02-10T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 5.65
+   },
+   {
+    "priceDate": "2018-02-10T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-02-10T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.17
+   },
+   {
+    "priceDate": "2018-02-10T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 4.43
+   },
+   {
+    "priceDate": "2018-02-10T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 2.77
+   },
+   {
+    "priceDate": "2018-02-10T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.44
+   },
+   {
+    "priceDate": "2018-02-10T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.03
+   }
+  ]
+ },
+ {
+  "day": "2018-02-14T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-02-14T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 5.55
+   },
+   {
+    "priceDate": "2018-02-14T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-02-14T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.01
+   },
+   {
+    "priceDate": "2018-02-14T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 4.29
+   },
+   {
+    "priceDate": "2018-02-14T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 2.77
+   },
+   {
+    "priceDate": "2018-02-14T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.44
+   },
+   {
+    "priceDate": "2018-02-14T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.03
+   }
+  ]
+ },
+ {
+  "day": "2018-02-24T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-02-24T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 5.55
+   },
+   {
+    "priceDate": "2018-02-24T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-02-24T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.15
+   },
+   {
+    "priceDate": "2018-02-24T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 4.44
+   },
+   {
+    "priceDate": "2018-02-24T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 2.77
+   },
+   {
+    "priceDate": "2018-02-24T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.44
+   },
+   {
+    "priceDate": "2018-02-24T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.03
+   }
+  ]
+ },
+ {
+  "day": "2018-02-28T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-02-28T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 5.66
+   },
+   {
+    "priceDate": "2018-02-28T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-02-28T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.15
+   },
+   {
+    "priceDate": "2018-02-28T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 4.44
+   },
+   {
+    "priceDate": "2018-02-28T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 2.77
+   },
+   {
+    "priceDate": "2018-02-28T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.44
+   },
+   {
+    "priceDate": "2018-02-28T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.03
+   }
+  ]
+ },
+ {
+  "day": "2018-03-14T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-03-14T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 5.66
+   },
+   {
+    "priceDate": "2018-03-14T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-03-14T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.15
+   },
+   {
+    "priceDate": "2018-03-14T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 4.32
+   },
+   {
+    "priceDate": "2018-03-14T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 2.77
+   },
+   {
+    "priceDate": "2018-03-14T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.44
+   },
+   {
+    "priceDate": "2018-03-14T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.03
+   }
+  ]
+ },
+ {
+  "day": "2018-03-21T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-03-21T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 5.81
+   },
+   {
+    "priceDate": "2018-03-21T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-03-21T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.15
+   },
+   {
+    "priceDate": "2018-03-21T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 4.32
+   },
+   {
+    "priceDate": "2018-03-21T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 2.86
+   },
+   {
+    "priceDate": "2018-03-21T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.52
+   },
+   {
+    "priceDate": "2018-03-21T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.15
+   }
+  ]
+ },
+ {
+  "day": "2018-03-22T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-03-22T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 5.81
+   },
+   {
+    "priceDate": "2018-03-22T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-03-22T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.15
+   },
+   {
+    "priceDate": "2018-03-22T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 4.47
+   },
+   {
+    "priceDate": "2018-03-22T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 2.86
+   },
+   {
+    "priceDate": "2018-03-22T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.52
+   },
+   {
+    "priceDate": "2018-03-22T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.15
+   }
+  ]
+ },
+ {
+  "day": "2018-03-23T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-03-23T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 5.81
+   },
+   {
+    "priceDate": "2018-03-23T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-03-23T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.32
+   },
+   {
+    "priceDate": "2018-03-23T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 4.47
+   },
+   {
+    "priceDate": "2018-03-23T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 2.86
+   },
+   {
+    "priceDate": "2018-03-23T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.52
+   },
+   {
+    "priceDate": "2018-03-23T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.15
+   }
+  ]
+ },
+ {
+  "day": "2018-03-27T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-03-27T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 5.94
+   },
+   {
+    "priceDate": "2018-03-27T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-03-27T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.32
+   },
+   {
+    "priceDate": "2018-03-27T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 4.47
+   },
+   {
+    "priceDate": "2018-03-27T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 2.86
+   },
+   {
+    "priceDate": "2018-03-27T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.52
+   },
+   {
+    "priceDate": "2018-03-27T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.15
+   }
+  ]
+ },
+ {
+  "day": "2018-03-28T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-03-28T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 5.94
+   },
+   {
+    "priceDate": "2018-03-28T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-03-28T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.32
+   },
+   {
+    "priceDate": "2018-03-28T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 4.58
+   },
+   {
+    "priceDate": "2018-03-28T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 2.86
+   },
+   {
+    "priceDate": "2018-03-28T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.52
+   },
+   {
+    "priceDate": "2018-03-28T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.15
+   }
+  ]
+ },
+ {
+  "day": "2018-03-29T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-03-29T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 5.94
+   },
+   {
+    "priceDate": "2018-03-29T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-03-29T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.32
+   },
+   {
+    "priceDate": "2018-03-29T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 4.58
+   },
+   {
+    "priceDate": "2018-03-29T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 2.92
+   },
+   {
+    "priceDate": "2018-03-29T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.59
+   },
+   {
+    "priceDate": "2018-03-29T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.25
+   }
+  ]
+ },
+ {
+  "day": "2018-04-12T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-04-12T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 5.94
+   },
+   {
+    "priceDate": "2018-04-12T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-04-12T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.5
+   },
+   {
+    "priceDate": "2018-04-12T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 4.58
+   },
+   {
+    "priceDate": "2018-04-12T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 2.92
+   },
+   {
+    "priceDate": "2018-04-12T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.59
+   },
+   {
+    "priceDate": "2018-04-12T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.25
+   }
+  ]
+ },
+ {
+  "day": "2018-04-13T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-04-13T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 5.94
+   },
+   {
+    "priceDate": "2018-04-13T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-04-13T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.63
+   },
+   {
+    "priceDate": "2018-04-13T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 4.85
+   },
+   {
+    "priceDate": "2018-04-13T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.09
+   },
+   {
+    "priceDate": "2018-04-13T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.73
+   },
+   {
+    "priceDate": "2018-04-13T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.45
+   }
+  ]
+ },
+ {
+  "day": "2018-04-14T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-04-14T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.1
+   },
+   {
+    "priceDate": "2018-04-14T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-04-14T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.63
+   },
+   {
+    "priceDate": "2018-04-14T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 4.85
+   },
+   {
+    "priceDate": "2018-04-14T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.09
+   },
+   {
+    "priceDate": "2018-04-14T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.73
+   },
+   {
+    "priceDate": "2018-04-14T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.45
+   }
+  ]
+ },
+ {
+  "day": "2018-05-08T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-05-08T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.1
+   },
+   {
+    "priceDate": "2018-05-08T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-05-08T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.63
+   },
+   {
+    "priceDate": "2018-05-08T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 4.85
+   },
+   {
+    "priceDate": "2018-05-08T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.23
+   },
+   {
+    "priceDate": "2018-05-08T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.88
+   },
+   {
+    "priceDate": "2018-05-08T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.59
+   }
+  ]
+ },
+ {
+  "day": "2018-05-09T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-05-09T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.08
+   },
+   {
+    "priceDate": "2018-05-09T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-05-09T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.53
+   },
+   {
+    "priceDate": "2018-05-09T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 4.85
+   },
+   {
+    "priceDate": "2018-05-09T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.23
+   },
+   {
+    "priceDate": "2018-05-09T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.88
+   },
+   {
+    "priceDate": "2018-05-09T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.59
+   }
+  ]
+ },
+ {
+  "day": "2018-05-10T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-05-10T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.08
+   },
+   {
+    "priceDate": "2018-05-10T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-05-10T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.56
+   },
+   {
+    "priceDate": "2018-05-10T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 4.85
+   },
+   {
+    "priceDate": "2018-05-10T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.23
+   },
+   {
+    "priceDate": "2018-05-10T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.88
+   },
+   {
+    "priceDate": "2018-05-10T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.59
+   }
+  ]
+ },
+ {
+  "day": "2018-05-11T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-05-11T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.08
+   },
+   {
+    "priceDate": "2018-05-11T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-05-11T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.56
+   },
+   {
+    "priceDate": "2018-05-11T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.07
+   },
+   {
+    "priceDate": "2018-05-11T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.23
+   },
+   {
+    "priceDate": "2018-05-11T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.88
+   },
+   {
+    "priceDate": "2018-05-11T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.59
+   }
+  ]
+ },
+ {
+  "day": "2018-05-12T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-05-12T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.08
+   },
+   {
+    "priceDate": "2018-05-12T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-05-12T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.56
+   },
+   {
+    "priceDate": "2018-05-12T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.07
+   },
+   {
+    "priceDate": "2018-05-12T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.35
+   },
+   {
+    "priceDate": "2018-05-12T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.99
+   },
+   {
+    "priceDate": "2018-05-12T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.71
+   }
+  ]
+ },
+ {
+  "day": "2018-05-15T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-05-15T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.26
+   },
+   {
+    "priceDate": "2018-05-15T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-05-15T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.72
+   },
+   {
+    "priceDate": "2018-05-15T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.07
+   },
+   {
+    "priceDate": "2018-05-15T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.35
+   },
+   {
+    "priceDate": "2018-05-15T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.99
+   },
+   {
+    "priceDate": "2018-05-15T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.71
+   }
+  ]
+ },
+ {
+  "day": "2018-05-17T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-05-17T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.26
+   },
+   {
+    "priceDate": "2018-05-17T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-05-17T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.72
+   },
+   {
+    "priceDate": "2018-05-17T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.07
+   },
+   {
+    "priceDate": "2018-05-17T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.48
+   },
+   {
+    "priceDate": "2018-05-17T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.14
+   },
+   {
+    "priceDate": "2018-05-17T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.86
+   }
+  ]
+ },
+ {
+  "day": "2018-05-22T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-05-22T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.26
+   },
+   {
+    "priceDate": "2018-05-22T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-05-22T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.72
+   },
+   {
+    "priceDate": "2018-05-22T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.29
+   },
+   {
+    "priceDate": "2018-05-22T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.58
+   },
+   {
+    "priceDate": "2018-05-22T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.26
+   },
+   {
+    "priceDate": "2018-05-22T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.97
+   }
+  ]
+ },
+ {
+  "day": "2018-05-25T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-05-25T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.26
+   },
+   {
+    "priceDate": "2018-05-25T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-05-25T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.72
+   },
+   {
+    "priceDate": "2018-05-25T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.55
+   },
+   {
+    "priceDate": "2018-05-25T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.79
+   },
+   {
+    "priceDate": "2018-05-25T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.47
+   },
+   {
+    "priceDate": "2018-05-25T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.23
+   }
+  ]
+ },
+ {
+  "day": "2018-05-26T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-05-26T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.26
+   },
+   {
+    "priceDate": "2018-05-26T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-05-26T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.72
+   },
+   {
+    "priceDate": "2018-05-26T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.55
+   },
+   {
+    "priceDate": "2018-05-26T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.69
+   },
+   {
+    "priceDate": "2018-05-26T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.37
+   },
+   {
+    "priceDate": "2018-05-26T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.12
+   }
+  ]
+ },
+ {
+  "day": "2018-05-29T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-05-29T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.26
+   },
+   {
+    "priceDate": "2018-05-29T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-05-29T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.72
+   },
+   {
+    "priceDate": "2018-05-29T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.37
+   },
+   {
+    "priceDate": "2018-05-29T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.69
+   },
+   {
+    "priceDate": "2018-05-29T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.37
+   },
+   {
+    "priceDate": "2018-05-29T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.12
+   }
+  ]
+ },
+ {
+  "day": "2018-05-30T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-05-30T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.26
+   },
+   {
+    "priceDate": "2018-05-30T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-05-30T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.72
+   },
+   {
+    "priceDate": "2018-05-30T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.37
+   },
+   {
+    "priceDate": "2018-05-30T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.55
+   },
+   {
+    "priceDate": "2018-05-30T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.23
+   },
+   {
+    "priceDate": "2018-05-30T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.96
+   }
+  ]
+ },
+ {
+  "day": "2018-05-31T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-05-31T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.26
+   },
+   {
+    "priceDate": "2018-05-31T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-05-31T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.72
+   },
+   {
+    "priceDate": "2018-05-31T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.24
+   },
+   {
+    "priceDate": "2018-05-31T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.55
+   },
+   {
+    "priceDate": "2018-05-31T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.23
+   },
+   {
+    "priceDate": "2018-05-31T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.96
+   }
+  ]
+ },
+ {
+  "day": "2018-06-02T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-06-02T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.26
+   },
+   {
+    "priceDate": "2018-06-02T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-06-02T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.72
+   },
+   {
+    "priceDate": "2018-06-02T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.24
+   },
+   {
+    "priceDate": "2018-06-02T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.55
+   },
+   {
+    "priceDate": "2018-06-02T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.23
+   },
+   {
+    "priceDate": "2018-06-02T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.96
+   }
+  ]
+ },
+ {
+  "day": "2018-07-03T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-07-03T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.26
+   },
+   {
+    "priceDate": "2018-07-03T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-07-03T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.72
+   },
+   {
+    "priceDate": "2018-07-03T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.24
+   },
+   {
+    "priceDate": "2018-07-03T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.64
+   },
+   {
+    "priceDate": "2018-07-03T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.37
+   },
+   {
+    "priceDate": "2018-07-03T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.0
+   }
+  ]
+ },
+ {
+  "day": "2018-07-17T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-07-17T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.26
+   },
+   {
+    "priceDate": "2018-07-17T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-07-17T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.72
+   },
+   {
+    "priceDate": "2018-07-17T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.24
+   },
+   {
+    "priceDate": "2018-07-17T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.64
+   },
+   {
+    "priceDate": "2018-07-17T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.37
+   },
+   {
+    "priceDate": "2018-07-17T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.0
+   }
+  ]
+ },
+ {
+  "day": "2018-07-18T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-07-18T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.26
+   },
+   {
+    "priceDate": "2018-07-18T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-07-18T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.72
+   },
+   {
+    "priceDate": "2018-07-18T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.24
+   },
+   {
+    "priceDate": "2018-07-18T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.64
+   },
+   {
+    "priceDate": "2018-07-18T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.37
+   },
+   {
+    "priceDate": "2018-07-18T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.0
+   }
+  ]
+ },
+ {
+  "day": "2018-07-31T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-07-31T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.26
+   },
+   {
+    "priceDate": "2018-07-31T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-07-31T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.72
+   },
+   {
+    "priceDate": "2018-07-31T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.41
+   },
+   {
+    "priceDate": "2018-07-31T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.64
+   },
+   {
+    "priceDate": "2018-07-31T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.37
+   },
+   {
+    "priceDate": "2018-07-31T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.0
+   }
+  ]
+ },
+ {
+  "day": "2018-08-01T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-08-01T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.26
+   },
+   {
+    "priceDate": "2018-08-01T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-08-01T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.72
+   },
+   {
+    "priceDate": "2018-08-01T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.41
+   },
+   {
+    "priceDate": "2018-08-01T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.77
+   },
+   {
+    "priceDate": "2018-08-01T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.49
+   },
+   {
+    "priceDate": "2018-08-01T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.16
+   }
+  ]
+ },
+ {
+  "day": "2018-08-10T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-08-10T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.27
+   },
+   {
+    "priceDate": "2018-08-10T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-08-10T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.72
+   },
+   {
+    "priceDate": "2018-08-10T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.59
+   },
+   {
+    "priceDate": "2018-08-10T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.86
+   },
+   {
+    "priceDate": "2018-08-10T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.57
+   },
+   {
+    "priceDate": "2018-08-10T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.3
+   }
+  ]
+ },
+ {
+  "day": "2018-08-14T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-08-14T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.27
+   },
+   {
+    "priceDate": "2018-08-14T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-08-14T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.72
+   },
+   {
+    "priceDate": "2018-08-14T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.07
+   },
+   {
+    "priceDate": "2018-08-14T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.22
+   },
+   {
+    "priceDate": "2018-08-14T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.93
+   },
+   {
+    "priceDate": "2018-08-14T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.74
+   }
+  ]
+ },
+ {
+  "day": "2018-08-15T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-08-15T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.27
+   },
+   {
+    "priceDate": "2018-08-15T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-08-15T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.72
+   },
+   {
+    "priceDate": "2018-08-15T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.71
+   },
+   {
+    "priceDate": "2018-08-15T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.68
+   },
+   {
+    "priceDate": "2018-08-15T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 4.38
+   },
+   {
+    "priceDate": "2018-08-15T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 5.31
+   }
+  ]
+ },
+ {
+  "day": "2018-08-16T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-08-16T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.86
+   },
+   {
+    "priceDate": "2018-08-16T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-08-16T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.26
+   },
+   {
+    "priceDate": "2018-08-16T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.48
+   },
+   {
+    "priceDate": "2018-08-16T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.49
+   },
+   {
+    "priceDate": "2018-08-16T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 4.2
+   },
+   {
+    "priceDate": "2018-08-16T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 5.09
+   }
+  ]
+ },
+ {
+  "day": "2018-08-17T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-08-17T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.86
+   },
+   {
+    "priceDate": "2018-08-17T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-08-17T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.26
+   },
+   {
+    "priceDate": "2018-08-17T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.08
+   },
+   {
+    "priceDate": "2018-08-17T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.17
+   },
+   {
+    "priceDate": "2018-08-17T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.89
+   },
+   {
+    "priceDate": "2018-08-17T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.72
+   }
+  ]
+ },
+ {
+  "day": "2018-08-18T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-08-18T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.88
+   },
+   {
+    "priceDate": "2018-08-18T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-08-18T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.29
+   },
+   {
+    "priceDate": "2018-08-18T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.89
+   },
+   {
+    "priceDate": "2018-08-18T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.04
+   },
+   {
+    "priceDate": "2018-08-18T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.76
+   },
+   {
+    "priceDate": "2018-08-18T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.55
+   }
+  ]
+ },
+ {
+  "day": "2018-08-28T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-08-28T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.88
+   },
+   {
+    "priceDate": "2018-08-28T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-08-28T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.29
+   },
+   {
+    "priceDate": "2018-08-28T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.24
+   },
+   {
+    "priceDate": "2018-08-28T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.32
+   },
+   {
+    "priceDate": "2018-08-28T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 4.01
+   },
+   {
+    "priceDate": "2018-08-28T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.87
+   }
+  ]
+ },
+ {
+  "day": "2018-08-29T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-08-29T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.9
+   },
+   {
+    "priceDate": "2018-08-29T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-08-29T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.31
+   },
+   {
+    "priceDate": "2018-08-29T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.38
+   },
+   {
+    "priceDate": "2018-08-29T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.43
+   },
+   {
+    "priceDate": "2018-08-29T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 4.11
+   },
+   {
+    "priceDate": "2018-08-29T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 5.0
+   }
+  ]
+ },
+ {
+  "day": "2018-09-01T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-09-01T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.9
+   },
+   {
+    "priceDate": "2018-09-01T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-09-01T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.31
+   },
+   {
+    "priceDate": "2018-09-01T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.59
+   },
+   {
+    "priceDate": "2018-09-01T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.6
+   },
+   {
+    "priceDate": "2018-09-01T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 4.27
+   },
+   {
+    "priceDate": "2018-09-01T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 5.2
+   }
+  ]
+ },
+ {
+  "day": "2018-09-04T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-09-04T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.9
+   },
+   {
+    "priceDate": "2018-09-04T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-09-04T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.31
+   },
+   {
+    "priceDate": "2018-09-04T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.59
+   },
+   {
+    "priceDate": "2018-09-04T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.6
+   },
+   {
+    "priceDate": "2018-09-04T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 4.27
+   },
+   {
+    "priceDate": "2018-09-04T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 5.2
+   }
+  ]
+ },
+ {
+  "day": "2018-09-05T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-09-05T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.91
+   },
+   {
+    "priceDate": "2018-09-05T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-09-05T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.33
+   },
+   {
+    "priceDate": "2018-09-05T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.81
+   },
+   {
+    "priceDate": "2018-09-05T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.71
+   },
+   {
+    "priceDate": "2018-09-05T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 4.34
+   },
+   {
+    "priceDate": "2018-09-05T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 5.35
+   }
+  ]
+ },
+ {
+  "day": "2018-09-13T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-09-13T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.91
+   },
+   {
+    "priceDate": "2018-09-13T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-09-13T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.33
+   },
+   {
+    "priceDate": "2018-09-13T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.64
+   },
+   {
+    "priceDate": "2018-09-13T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.61
+   },
+   {
+    "priceDate": "2018-09-13T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 4.28
+   },
+   {
+    "priceDate": "2018-09-13T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 5.22
+   }
+  ]
+ },
+ {
+  "day": "2018-09-18T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-09-18T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.91
+   },
+   {
+    "priceDate": "2018-09-18T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-09-18T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.33
+   },
+   {
+    "priceDate": "2018-09-18T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.3
+   },
+   {
+    "priceDate": "2018-09-18T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.35
+   },
+   {
+    "priceDate": "2018-09-18T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 4.01
+   },
+   {
+    "priceDate": "2018-09-18T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.91
+   }
+  ]
+ },
+ {
+  "day": "2018-09-19T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-09-19T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.91
+   },
+   {
+    "priceDate": "2018-09-19T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-09-19T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.33
+   },
+   {
+    "priceDate": "2018-09-19T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.45
+   },
+   {
+    "priceDate": "2018-09-19T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.46
+   },
+   {
+    "priceDate": "2018-09-19T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 4.12
+   },
+   {
+    "priceDate": "2018-09-19T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 5.04
+   }
+  ]
+ },
+ {
+  "day": "2018-09-26T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-09-26T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.92
+   },
+   {
+    "priceDate": "2018-09-26T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-09-26T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.35
+   },
+   {
+    "priceDate": "2018-09-26T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.45
+   },
+   {
+    "priceDate": "2018-09-26T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.46
+   },
+   {
+    "priceDate": "2018-09-26T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 4.12
+   },
+   {
+    "priceDate": "2018-09-26T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 5.04
+   }
+  ]
+ },
+ {
+  "day": "2018-09-27T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-09-27T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.92
+   },
+   {
+    "priceDate": "2018-09-27T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-09-27T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.35
+   },
+   {
+    "priceDate": "2018-09-27T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.45
+   },
+   {
+    "priceDate": "2018-09-27T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.59
+   },
+   {
+    "priceDate": "2018-09-27T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 4.22
+   },
+   {
+    "priceDate": "2018-09-27T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 5.17
+   }
+  ]
+ },
+ {
+  "day": "2018-10-03T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-10-03T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.94
+   },
+   {
+    "priceDate": "2018-10-03T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-10-03T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.37
+   },
+   {
+    "priceDate": "2018-10-03T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.45
+   },
+   {
+    "priceDate": "2018-10-03T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.59
+   },
+   {
+    "priceDate": "2018-10-03T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 4.22
+   },
+   {
+    "priceDate": "2018-10-03T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 5.17
+   }
+  ]
+ },
+ {
+  "day": "2018-10-04T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-10-04T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.94
+   },
+   {
+    "priceDate": "2018-10-04T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-10-04T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.37
+   },
+   {
+    "priceDate": "2018-10-04T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.68
+   },
+   {
+    "priceDate": "2018-10-04T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.59
+   },
+   {
+    "priceDate": "2018-10-04T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 4.22
+   },
+   {
+    "priceDate": "2018-10-04T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 5.17
+   }
+  ]
+ },
+ {
+  "day": "2018-10-06T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-10-06T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.94
+   },
+   {
+    "priceDate": "2018-10-06T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-10-06T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.37
+   },
+   {
+    "priceDate": "2018-10-06T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.68
+   },
+   {
+    "priceDate": "2018-10-06T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.88
+   },
+   {
+    "priceDate": "2018-10-06T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 4.45
+   },
+   {
+    "priceDate": "2018-10-06T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 5.45
+   }
+  ]
+ },
+ {
+  "day": "2018-10-09T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-10-09T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.94
+   },
+   {
+    "priceDate": "2018-10-09T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-10-09T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.37
+   },
+   {
+    "priceDate": "2018-10-09T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.68
+   },
+   {
+    "priceDate": "2018-10-09T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.88
+   },
+   {
+    "priceDate": "2018-10-09T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 4.45
+   },
+   {
+    "priceDate": "2018-10-09T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 5.45
+   }
+  ]
+ },
+ {
+  "day": "2018-10-12T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-10-12T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.96
+   },
+   {
+    "priceDate": "2018-10-12T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-10-12T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.39
+   },
+   {
+    "priceDate": "2018-10-12T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.68
+   },
+   {
+    "priceDate": "2018-10-12T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.88
+   },
+   {
+    "priceDate": "2018-10-12T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 4.45
+   },
+   {
+    "priceDate": "2018-10-12T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 5.45
+   }
+  ]
+ },
+ {
+  "day": "2018-10-16T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-10-16T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.96
+   },
+   {
+    "priceDate": "2018-10-16T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-10-16T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.39
+   },
+   {
+    "priceDate": "2018-10-16T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.68
+   },
+   {
+    "priceDate": "2018-10-16T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.57
+   },
+   {
+    "priceDate": "2018-10-16T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 4.17
+   },
+   {
+    "priceDate": "2018-10-16T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 5.11
+   }
+  ]
+ },
+ {
+  "day": "2018-10-17T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-10-17T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.96
+   },
+   {
+    "priceDate": "2018-10-17T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-10-17T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.39
+   },
+   {
+    "priceDate": "2018-10-17T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.68
+   },
+   {
+    "priceDate": "2018-10-17T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.57
+   },
+   {
+    "priceDate": "2018-10-17T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 4.17
+   },
+   {
+    "priceDate": "2018-10-17T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 5.11
+   }
+  ]
+ },
+ {
+  "day": "2018-10-18T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-10-18T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.96
+   },
+   {
+    "priceDate": "2018-10-18T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-10-18T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.39
+   },
+   {
+    "priceDate": "2018-10-18T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.35
+   },
+   {
+    "priceDate": "2018-10-18T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.57
+   },
+   {
+    "priceDate": "2018-10-18T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 4.17
+   },
+   {
+    "priceDate": "2018-10-18T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 5.11
+   }
+  ]
+ },
+ {
+  "day": "2018-10-19T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-10-19T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.96
+   },
+   {
+    "priceDate": "2018-10-19T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-10-19T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.39
+   },
+   {
+    "priceDate": "2018-10-19T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.35
+   },
+   {
+    "priceDate": "2018-10-19T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.39
+   },
+   {
+    "priceDate": "2018-10-19T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 4.03
+   },
+   {
+    "priceDate": "2018-10-19T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.91
+   }
+  ]
+ },
+ {
+  "day": "2018-10-20T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-10-20T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.96
+   },
+   {
+    "priceDate": "2018-10-20T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-10-20T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.39
+   },
+   {
+    "priceDate": "2018-10-20T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.35
+   },
+   {
+    "priceDate": "2018-10-20T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.39
+   },
+   {
+    "priceDate": "2018-10-20T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 4.03
+   },
+   {
+    "priceDate": "2018-10-20T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.91
+   }
+  ]
+ },
+ {
+  "day": "2018-10-24T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-10-24T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.98
+   },
+   {
+    "priceDate": "2018-10-24T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-10-24T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.41
+   },
+   {
+    "priceDate": "2018-10-24T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.35
+   },
+   {
+    "priceDate": "2018-10-24T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.39
+   },
+   {
+    "priceDate": "2018-10-24T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 4.03
+   },
+   {
+    "priceDate": "2018-10-24T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.91
+   }
+  ]
+ },
+ {
+  "day": "2018-10-25T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-10-25T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.98
+   },
+   {
+    "priceDate": "2018-10-25T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-10-25T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.41
+   },
+   {
+    "priceDate": "2018-10-25T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.35
+   },
+   {
+    "priceDate": "2018-10-25T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.39
+   },
+   {
+    "priceDate": "2018-10-25T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 4.03
+   },
+   {
+    "priceDate": "2018-10-25T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.91
+   }
+  ]
+ },
+ {
+  "day": "2018-10-27T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-10-27T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.98
+   },
+   {
+    "priceDate": "2018-10-27T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-10-27T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.41
+   },
+   {
+    "priceDate": "2018-10-27T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.35
+   },
+   {
+    "priceDate": "2018-10-27T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.39
+   },
+   {
+    "priceDate": "2018-10-27T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 4.03
+   },
+   {
+    "priceDate": "2018-10-27T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.91
+   }
+  ]
+ },
+ {
+  "day": "2018-10-31T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-10-31T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.98
+   },
+   {
+    "priceDate": "2018-10-31T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-10-31T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.41
+   },
+   {
+    "priceDate": "2018-10-31T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.15
+   },
+   {
+    "priceDate": "2018-10-31T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.39
+   },
+   {
+    "priceDate": "2018-10-31T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 4.03
+   },
+   {
+    "priceDate": "2018-10-31T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.91
+   }
+  ]
+ },
+ {
+  "day": "2018-11-01T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-11-01T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.98
+   },
+   {
+    "priceDate": "2018-11-01T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-11-01T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.41
+   },
+   {
+    "priceDate": "2018-11-01T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.15
+   },
+   {
+    "priceDate": "2018-11-01T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.39
+   },
+   {
+    "priceDate": "2018-11-01T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 4.03
+   },
+   {
+    "priceDate": "2018-11-01T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.91
+   }
+  ]
+ },
+ {
+  "day": "2018-11-02T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-11-02T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.99
+   },
+   {
+    "priceDate": "2018-11-02T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-11-02T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.42
+   },
+   {
+    "priceDate": "2018-11-02T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 6.15
+   },
+   {
+    "priceDate": "2018-11-02T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.39
+   },
+   {
+    "priceDate": "2018-11-02T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 4.03
+   },
+   {
+    "priceDate": "2018-11-02T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.91
+   }
+  ]
+ },
+ {
+  "day": "2018-11-03T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-11-03T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.82
+   },
+   {
+    "priceDate": "2018-11-03T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-11-03T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.42
+   },
+   {
+    "priceDate": "2018-11-03T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.92
+   },
+   {
+    "priceDate": "2018-11-03T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.39
+   },
+   {
+    "priceDate": "2018-11-03T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 4.03
+   },
+   {
+    "priceDate": "2018-11-03T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.91
+   }
+  ]
+ },
+ {
+  "day": "2018-11-06T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-11-06T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.82
+   },
+   {
+    "priceDate": "2018-11-06T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-11-06T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.42
+   },
+   {
+    "priceDate": "2018-11-06T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.92
+   },
+   {
+    "priceDate": "2018-11-06T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.17
+   },
+   {
+    "priceDate": "2018-11-06T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.87
+   },
+   {
+    "priceDate": "2018-11-06T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.62
+   }
+  ]
+ },
+ {
+  "day": "2018-11-07T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-11-07T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.82
+   },
+   {
+    "priceDate": "2018-11-07T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-11-07T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.42
+   },
+   {
+    "priceDate": "2018-11-07T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.92
+   },
+   {
+    "priceDate": "2018-11-07T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.17
+   },
+   {
+    "priceDate": "2018-11-07T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.87
+   },
+   {
+    "priceDate": "2018-11-07T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.62
+   }
+  ]
+ },
+ {
+  "day": "2018-11-08T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-11-08T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.62
+   },
+   {
+    "priceDate": "2018-11-08T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-11-08T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.42
+   },
+   {
+    "priceDate": "2018-11-08T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.73
+   },
+   {
+    "priceDate": "2018-11-08T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.17
+   },
+   {
+    "priceDate": "2018-11-08T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.87
+   },
+   {
+    "priceDate": "2018-11-08T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.62
+   }
+  ]
+ },
+ {
+  "day": "2018-11-09T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-11-09T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.62
+   },
+   {
+    "priceDate": "2018-11-09T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-11-09T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.42
+   },
+   {
+    "priceDate": "2018-11-09T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.73
+   },
+   {
+    "priceDate": "2018-11-09T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.08
+   },
+   {
+    "priceDate": "2018-11-09T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.72
+   },
+   {
+    "priceDate": "2018-11-09T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.55
+   }
+  ]
+ },
+ {
+  "day": "2018-11-10T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-11-10T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.62
+   },
+   {
+    "priceDate": "2018-11-10T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-11-10T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.42
+   },
+   {
+    "priceDate": "2018-11-10T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.73
+   },
+   {
+    "priceDate": "2018-11-10T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 4.08
+   },
+   {
+    "priceDate": "2018-11-10T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.72
+   },
+   {
+    "priceDate": "2018-11-10T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.55
+   }
+  ]
+ },
+ {
+  "day": "2018-11-17T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-11-17T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.62
+   },
+   {
+    "priceDate": "2018-11-17T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-11-17T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.42
+   },
+   {
+    "priceDate": "2018-11-17T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.73
+   },
+   {
+    "priceDate": "2018-11-17T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.93
+   },
+   {
+    "priceDate": "2018-11-17T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.57
+   },
+   {
+    "priceDate": "2018-11-17T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.38
+   }
+  ]
+ },
+ {
+  "day": "2018-11-20T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-11-20T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.43
+   },
+   {
+    "priceDate": "2018-11-20T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-11-20T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.42
+   },
+   {
+    "priceDate": "2018-11-20T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.73
+   },
+   {
+    "priceDate": "2018-11-20T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.93
+   },
+   {
+    "priceDate": "2018-11-20T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.57
+   },
+   {
+    "priceDate": "2018-11-20T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.38
+   }
+  ]
+ },
+ {
+  "day": "2018-11-22T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-11-22T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.43
+   },
+   {
+    "priceDate": "2018-11-22T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-11-22T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.42
+   },
+   {
+    "priceDate": "2018-11-22T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.45
+   },
+   {
+    "priceDate": "2018-11-22T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.77
+   },
+   {
+    "priceDate": "2018-11-22T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.41
+   },
+   {
+    "priceDate": "2018-11-22T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.18
+   }
+  ]
+ },
+ {
+  "day": "2018-11-23T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-11-23T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.43
+   },
+   {
+    "priceDate": "2018-11-23T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-11-23T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.29
+   },
+   {
+    "priceDate": "2018-11-23T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.45
+   },
+   {
+    "priceDate": "2018-11-23T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.77
+   },
+   {
+    "priceDate": "2018-11-23T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.41
+   },
+   {
+    "priceDate": "2018-11-23T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.18
+   }
+  ]
+ },
+ {
+  "day": "2018-11-24T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-11-24T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.29
+   },
+   {
+    "priceDate": "2018-11-24T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-11-24T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.29
+   },
+   {
+    "priceDate": "2018-11-24T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.45
+   },
+   {
+    "priceDate": "2018-11-24T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.77
+   },
+   {
+    "priceDate": "2018-11-24T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.41
+   },
+   {
+    "priceDate": "2018-11-24T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 4.18
+   }
+  ]
+ },
+ {
+  "day": "2018-11-27T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-11-27T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.14
+   },
+   {
+    "priceDate": "2018-11-27T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-11-27T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.07
+   },
+   {
+    "priceDate": "2018-11-27T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.21
+   },
+   {
+    "priceDate": "2018-11-27T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.57
+   },
+   {
+    "priceDate": "2018-11-27T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.21
+   },
+   {
+    "priceDate": "2018-11-27T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.94
+   }
+  ]
+ },
+ {
+  "day": "2018-11-28T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-11-28T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.14
+   },
+   {
+    "priceDate": "2018-11-28T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-11-28T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.08
+   },
+   {
+    "priceDate": "2018-11-28T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.21
+   },
+   {
+    "priceDate": "2018-11-28T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.57
+   },
+   {
+    "priceDate": "2018-11-28T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.21
+   },
+   {
+    "priceDate": "2018-11-28T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.94
+   }
+  ]
+ },
+ {
+  "day": "2018-12-05T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-12-05T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.14
+   },
+   {
+    "priceDate": "2018-12-05T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-12-05T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.0
+   },
+   {
+    "priceDate": "2018-12-05T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.13
+   },
+   {
+    "priceDate": "2018-12-05T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.57
+   },
+   {
+    "priceDate": "2018-12-05T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.21
+   },
+   {
+    "priceDate": "2018-12-05T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.94
+   }
+  ]
+ },
+ {
+  "day": "2018-12-06T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-12-06T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.14
+   },
+   {
+    "priceDate": "2018-12-06T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-12-06T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.0
+   },
+   {
+    "priceDate": "2018-12-06T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.23
+   },
+   {
+    "priceDate": "2018-12-06T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.57
+   },
+   {
+    "priceDate": "2018-12-06T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 3.21
+   },
+   {
+    "priceDate": "2018-12-06T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.94
+   }
+  ]
+ },
+ {
+  "day": "2018-12-20T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-12-20T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.14
+   },
+   {
+    "priceDate": "2018-12-20T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-12-20T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.0
+   },
+   {
+    "priceDate": "2018-12-20T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.23
+   },
+   {
+    "priceDate": "2018-12-20T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.32
+   },
+   {
+    "priceDate": "2018-12-20T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.93
+   },
+   {
+    "priceDate": "2018-12-20T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.7
+   }
+  ]
+ },
+ {
+  "day": "2018-12-21T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-12-21T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.14
+   },
+   {
+    "priceDate": "2018-12-21T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-12-21T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.0
+   },
+   {
+    "priceDate": "2018-12-21T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 5.06
+   },
+   {
+    "priceDate": "2018-12-21T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.32
+   },
+   {
+    "priceDate": "2018-12-21T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.93
+   },
+   {
+    "priceDate": "2018-12-21T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.7
+   }
+  ]
+ },
+ {
+  "day": "2018-12-22T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-12-22T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 6.14
+   },
+   {
+    "priceDate": "2018-12-22T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-12-22T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 6.0
+   },
+   {
+    "priceDate": "2018-12-22T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 4.93
+   },
+   {
+    "priceDate": "2018-12-22T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.32
+   },
+   {
+    "priceDate": "2018-12-22T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.93
+   },
+   {
+    "priceDate": "2018-12-22T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.7
+   }
+  ]
+ },
+ {
+  "day": "2018-12-25T00:00:00.0000000+03:00",
+  "prices": [
+   {
+    "priceDate": "2018-12-25T00:00:00.0000000+03:00",
+    "productName": "Kurşunsuz Benzin 95",
+    "productShortName": "KURS",
+    "productCode": "A100",
+    "amount": 5.87
+   },
+   {
+    "priceDate": "2018-12-25T00:00:00.0000000+03:00",
+    "productName": "Motorin EcoForce",
+    "productShortName": "MT_ECO",
+    "productCode": "A128",
+    "amount": 0.0
+   },
+   {
+    "priceDate": "2018-12-25T00:00:00.0000000+03:00",
+    "productName": "Motorin UltraForce",
+    "productShortName": "MT_ULT",
+    "productCode": "A121",
+    "amount": 5.72
+   },
+   {
+    "priceDate": "2018-12-25T00:00:00.0000000+03:00",
+    "productName": "Gazyağı",
+    "productShortName": "GY",
+    "productCode": "A110",
+    "amount": 4.93
+   },
+   {
+    "priceDate": "2018-12-25T00:00:00.0000000+03:00",
+    "productName": "Fuel Oil",
+    "productShortName": "F. Oil",
+    "productCode": "A212",
+    "amount": 3.2
+   },
+   {
+    "priceDate": "2018-12-25T00:00:00.0000000+03:00",
+    "productName": "Yüksek Kükürtlü Fuel Oil",
+    "productShortName": "YKFO",
+    "productCode": "A218",
+    "amount": 2.79
+   },
+   {
+    "priceDate": "2018-12-25T00:00:00.0000000+03:00",
+    "productName": "Kalorifer Yakıtı",
+    "productShortName": "Kalori",
+    "productCode": "A201",
+    "amount": 3.55
+   }
+  ]
+ }
+]

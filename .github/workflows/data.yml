@@ -1,0 +1,81 @@
+# Maintains the historical price archive published as assets of the
+# "data-latest" GitHub release (see src/opet/archive.py).
+#
+# First run: trigger manually with mode=backfill. It downloads the history of
+# every district since 2005 (~7,600 requests, roughly 2 hours) and stops
+# cleanly before the job time limit; run it again until it reports
+# finished=True. After that the daily schedule keeps the archive current.
+name: Price archive
+
+on:
+  schedule:
+    - cron: "30 3 * * *" # 06:30 Turkey time
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "update (last 7 days) or backfill (full history, resumable)"
+        type: choice
+        options: [update, backfill]
+        default: update
+
+permissions:
+  contents: write
+
+concurrency:
+  group: price-archive
+  cancel-in-progress: false
+
+env:
+  TAG: data-latest
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --frozen --no-dev
+
+      - name: Ensure the data release exists
+        run: |
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" \
+            --prerelease --latest=false --title "Price archive" \
+            --notes "Historical Opet fuel prices, updated daily. Use \`opet data sync\` to download."
+
+      - name: Restore the archive from the published files
+        run: |
+          mkdir -p published
+          gh release download "$TAG" --dir published --clobber || true
+          if [ -f published/manifest.json ]; then
+            uv run opet archive import --db archive.sqlite --src published
+          fi
+
+      - name: Backfill
+        if: github.event.inputs.mode == 'backfill'
+        run: uv run opet archive backfill --db archive.sqlite --max-minutes 300
+
+      - name: Update
+        if: github.event.inputs.mode != 'backfill'
+        run: uv run opet archive update --db archive.sqlite --days 7
+
+      - name: Verify against the live Opet API
+        # A failing check stops the run before anything is uploaded.
+        # Incomplete districts only warn here (a backfill may need several runs);
+        # check completeness before a package release with
+        # `opet archive verify` (without --allow-incomplete).
+        run: uv run opet archive verify --db archive.sqlite --allow-incomplete --samples 20
+
+      - name: Export and publish
+        run: |
+          uv run opet archive export --db archive.sqlite --out export
+          # Upload only files whose content changed (past years stay identical),
+          # and the manifest last so clients never see hashes of files not yet uploaded.
+          for f in export/*.csv.gz; do
+            name=$(basename "$f")
+            if [ ! -f "published/$name" ] || ! cmp -s "$f" "published/$name"; then
+              gh release upload "$TAG" "$f" --clobber
+            fi
+          done
+          gh release upload "$TAG" export/manifest.json --clobber
