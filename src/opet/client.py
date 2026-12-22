@@ -324,7 +324,7 @@ class _Flows:
         if start_d > end_d:
             raise ValueError("start must not be after end")
         d = yield from self._district(district, province)
-        if self.archive is not None and self.archive.covers(d.code, end_d):
+        if self.archive is not None and self.archive.covers(d.code, start_d, end_d):
             changes, source = self.archive.history(d.code, start_d, end_d), "archive"
         else:
             changes = yield from self._upstream_history(d.code, start_d - _LOOKBACK, end_d)
@@ -345,7 +345,7 @@ class _Flows:
     ) -> Flow[PricesOnDate]:
         on_d = _as_date(on)
         d = yield from self._district(district, province)
-        if self.archive is not None and self.archive.covers(d.code, on_d):
+        if self.archive is not None and self.archive.covers(d.code, on_d - _MAX_RANGE, on_d):
             changes, source = self.archive.prices_on(d.code, on_d), "archive"
         else:
             window = yield from self._upstream_history(d.code, on_d - _MAX_RANGE, on_d)

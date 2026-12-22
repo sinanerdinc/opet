@@ -113,6 +113,8 @@ async def test_mcp_tools(fake_opet):
         "get_fuel_prices",
         "get_price_history",
         "get_prices_on_date",
+        "archive_status",
+        "sync_archive",
     }
     result = await server.call_tool(
         "get_prices_on_date", {"district": "KADIKÖY", "province": "34", "date": "2018-01-05"}
@@ -129,3 +131,45 @@ async def test_mcp_errors_are_tool_errors(fake_opet):
     server = create_server(AsyncOpetClient(archive=None))
     with pytest.raises(ToolError, match="No province"):
         await server.call_tool("get_fuel_prices", {"province": "99"})
+
+
+@pytest.mark.anyio
+async def test_mcp_archive_status_and_sync(fake_opet, tmp_path):
+    import datetime as dt
+
+    import httpx
+
+    from opet import archive as arc
+    from opet.models import District
+
+    producer = arc.Archive(tmp_path / "producer.sqlite")
+    producer.upsert_districts(
+        [District(code="034009", name="KADIKÖY", province_code=34, province_name="X")]
+    )
+    with OpetClient(archive=None) as sync_client:
+        changes = sync_client._run(
+            sync_client._upstream_history("034009", dt.date(2018, 1, 1), dt.date(2018, 12, 31))
+        )
+    producer.ingest("034009", changes, synced_until=dt.date(2018, 12, 31))
+    out = tmp_path / "out"
+    arc.export(producer, out)
+
+    def serve(request: httpx.Request) -> httpx.Response:
+        return httpx.Response(200, content=(out / request.url.path.rsplit("/", 1)[1]).read_bytes())
+
+    client = AsyncOpetClient(archive=None)
+    server = create_server(client, data_url="https://data.example")
+    with respx.mock(base_url="https://data.example", assert_all_called=False) as router:
+        router.get(path__regex=r"/.*").mock(side_effect=serve)
+        status = (await server.call_tool("archive_status", {})).structured_content
+        assert status["local"] is None
+        assert status["remote"]["options"][0]["from_year"] == 2018
+
+        synced = (await server.call_tool("sync_archive", {})).structured_content
+    assert synced["archive"]["districts_with_history"] == 1
+    assert client.archive is not None  # later queries use the new archive
+
+    result = await server.call_tool(
+        "get_prices_on_date", {"district": "034009", "date": "2018-12-30"}
+    )
+    assert result.structured_content["source"] == "archive"
