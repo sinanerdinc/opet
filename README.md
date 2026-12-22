@@ -6,7 +6,9 @@
 
 <p align="center">
   <a href="https://github.com/sinanerdinc/opet/actions/workflows/ci.yml"><img src="https://github.com/sinanerdinc/opet/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/sinanerdinc/opet/actions/workflows/python-publish.yml"><img src="https://github.com/sinanerdinc/opet/actions/workflows/python-publish.yml/badge.svg" alt="Release"></a>
   <a href="https://pypi.org/project/opet/"><img src="https://img.shields.io/pypi/v/opet.svg" alt="PyPI"></a>
+  <a href="https://github.com/sinanerdinc/opet/pkgs/container/opet"><img src="https://img.shields.io/badge/ghcr.io-opet-blue?logo=docker" alt="Docker (GHCR)"></a>
 </p>
 
 <p align="center">
