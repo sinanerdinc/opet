@@ -35,7 +35,7 @@ jobs:
     timeout-minutes: 340
     steps:
       - uses: actions/checkout@v7
-      - uses: astral-sh/setup-uv@v10
+      - uses: astral-sh/setup-uv@v10.4.2
       - run: uv sync --frozen --no-dev
 
       - name: Ensure the data release exists
