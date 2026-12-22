@@ -24,6 +24,17 @@ pip install "opet[all]"
 
 Requires Python 3.10+.
 
+## Quick start
+
+```bash
+opet prices 34 -d kadıköy                      # current prices
+opet data sync                                 # download the price archive (17 MB, once)
+opet history 34 -d kadıköy --on 2018-03-15     # prices on any date since 2005
+```
+
+Historical queries also work without `opet data sync`, but every query then goes to Opet's
+API (slower, needs internet). Run `opet data sync` again whenever you want the latest data.
+
 ## Provinces, Istanbul and districts
 
 A province can be given as a **plate code** (`34`), an **Opet code** (`934`) or a **name**
@@ -80,25 +91,50 @@ network, and responses are cached in memory for a few minutes.
 
 ## Historical archive
 
-History can always be fetched live from Opet. For faster and offline queries, download the
-archive (about 15 MB to download and ~160 MB on disk, updated daily):
+The archive holds every price change of all ~950 districts since September 2005. It is
+rebuilt daily and published as yearly files, so you can download all of it or only recent
+years:
 
 ```bash
-opet data sync     # first run downloads everything; later runs fetch only changed files
-opet data status
+opet data info                    # what can be downloaded and how big it is
+opet data sync                    # full history: ~17 MB download, ~190 MB on disk
+opet data sync --from-year 2021   # only 2021 onwards: ~7 MB download, ~80 MB on disk
+opet data status                  # what you have locally
 ```
 
-The archive is stored in your user data directory (override with `OPET_ARCHIVE_PATH`).
-When it exists, `OpetClient` answers historical queries from it and falls back to the Opet
-API for anything it does not cover yet (for example today's prices).
+```
+$ opet data info
+FROM YEAR  DOWNLOAD  ON DISK (approx.)  COMMAND
+---------  --------  -----------------  -------------------------------
+2005       17.0 MB   187 MB             opet data sync --from-year 2005
+2011       13.6 MB   150 MB             opet data sync --from-year 2011
+2016       11.0 MB   121 MB             opet data sync --from-year 2016
+2021       6.9 MB    76 MB              opet data sync --from-year 2021
+2026       1.6 MB    18 MB              opet data sync --from-year 2026
+```
 
-How it is built: a [scheduled workflow](.github/workflows/data.yml) collects the history of
-all ~950 districts and publishes yearly `prices-YYYY.csv.gz` files plus a `manifest.json`
-on the [`data-latest` release](https://github.com/sinanerdinc/opet/releases/tag/data-latest).
-Past years never change, so `opet data sync` usually downloads a single small file. Before
-each upload the workflow runs `opet archive verify`, which compares random samples with the
-live Opet API and refuses to publish on any mismatch. The CSV files can also be used directly
-with pandas, DuckDB or a spreadsheet.
+**Keeping it up to date:** run `opet data sync` again. Only changed files are downloaded,
+usually just the current year (around 1-2 MB), and your chosen `--from-year` is kept. Pass
+an earlier `--from-year` to extend the archive further back.
+
+**How queries use it:** when the archive exists, `OpetClient` (and so the CLI, HTTP API and
+MCP server) answers historical queries from it. Anything it does not cover falls back to the
+live Opet API automatically, for example dates newer than the last sync or older than your
+`--from-year`. A "prices on date X" lookup needs the three years before X, so with
+`--from-year 2021` it is answered locally from 2024 onwards. Every result has a `source`
+field (`archive` or `opet-api`).
+
+The archive is stored in your user data directory (on macOS
+`~/Library/Application Support/opet/archive.sqlite`); set `OPET_ARCHIVE_PATH` to use another
+file.
+
+**How it is built:** a [scheduled workflow](.github/workflows/data.yml) collects the history
+of every district daily and publishes yearly `prices-YYYY.csv.gz` files plus a
+`manifest.json` on the
+[`data-latest` release](https://github.com/sinanerdinc/opet/releases/tag/data-latest). Before
+each upload it runs `opet archive verify`, which compares random samples with the live Opet
+API and refuses to publish on any mismatch. The CSV files can also be used directly with
+pandas, DuckDB or a spreadsheet.
 
 ## HTTP API
 
@@ -120,8 +156,20 @@ Errors: `404` unknown province/district, `422` invalid input, `502` Opet unreach
 ## MCP server
 
 Lets AI assistants (Claude, Cursor, …) answer questions such as *"What did diesel cost in
-Kadıköy in March 2018?"*. Tools: `list_provinces`, `list_districts`, `get_fuel_prices`,
-`get_price_history`, `get_prices_on_date`.
+Kadıköy in March 2018?"*.
+
+| Tool | Description |
+|------|-------------|
+| `list_provinces`, `list_districts` | Provinces and districts |
+| `get_fuel_prices` | Current prices |
+| `get_price_history`, `get_prices_on_date` | History since 2005 |
+| `archive_status` | Local archive contents and download options (years, sizes) |
+| `sync_archive` | Download or refresh the local archive, optionally `from_year` |
+
+Historical questions work without a local archive. When you ask several of them, the
+assistant can offer to download the archive: it shows that data goes back to 2005 and lets
+you choose the full history or only recent years. It only downloads after you agree.
+Asking it to "update the fuel price archive" runs `sync_archive` to fetch the latest data.
 
 Claude Code:
 
@@ -147,7 +195,8 @@ For remote use run `opet mcp --transport streamable-http --port 8001`.
 docker run --rm ghcr.io/sinanerdinc/opet prices 34 -d kadıköy
 docker run --rm -p 8000:8000 ghcr.io/sinanerdinc/opet serve
 docker run --rm -i ghcr.io/sinanerdinc/opet mcp
-docker run --rm -v opet-data:/data ghcr.io/sinanerdinc/opet data sync   # persist the archive
+docker run --rm -v opet-data:/data ghcr.io/sinanerdinc/opet data sync   # archive in a volume
+docker run --rm -v opet-data:/data ghcr.io/sinanerdinc/opet history 34 -d kadıköy --on 2018-03-15
 ```
 
 ## Upgrading from 0.1

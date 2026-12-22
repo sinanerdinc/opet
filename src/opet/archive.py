@@ -133,8 +133,20 @@ class Archive:
             ).fetchone()
         return dt.date.fromisoformat(row[0]) if row and row[0] else None
 
-    def covers(self, code: str, end: dt.date) -> bool:
-        """True if the archive has the complete history of ``code`` up to ``end``."""
+    def from_year(self) -> int | None:
+        """First year downloaded by a partial ``sync``; ``None`` = full history."""
+        value = self.get_meta("from_year")
+        return int(value) if value else None
+
+    def coverage_start(self) -> dt.date:
+        year = self.from_year()
+        return dt.date(year, 1, 1) if year else ARCHIVE_START
+
+    def covers(self, code: str, start: dt.date, end: dt.date) -> bool:
+        """True if the archive has the complete history of ``code`` from
+        ``start`` to ``end``."""
+        if self.from_year() and start < self.coverage_start():
+            return False
         until = self.synced_until(code)
         return until is not None and until >= end
 
@@ -177,6 +189,8 @@ class Archive:
             synced = conn.execute("SELECT MIN(synced_until) FROM districts").fetchone()[0]
         return {
             "path": str(self.path),
+            "size_mb": round(self.path.stat().st_size / 1e6, 1),
+            "coverage_start": self.coverage_start().isoformat(),
             "districts": districts,
             "districts_with_history": complete,
             "price_changes": changes,
@@ -620,6 +634,7 @@ def _read_csv(data: bytes) -> list[dict[str, str]]:
 def _import_file(archive: Archive, name: str, data: bytes) -> None:
     rows = _read_csv(data)
     with archive._connect() as conn:
+        conn.execute("PRAGMA synchronous = OFF")  # bulk import; checksummed source
         if name == "districts.csv.gz":
             conn.execute("DELETE FROM districts")
             conn.executemany(
@@ -657,35 +672,104 @@ def _import_file(archive: Archive, name: str, data: bytes) -> None:
 class SyncResult:
     downloaded: list[str]
     unchanged: int
+    from_year: int | None
     manifest: dict[str, Any]
+
+
+def _year_of(name: str) -> int | None:
+    if name.startswith("prices-"):
+        return int(name.removeprefix("prices-").removesuffix(".csv.gz"))
+    return None
+
+
+def fetch_manifest(base_url: str = DATA_URL, http: httpx.Client | None = None) -> dict[str, Any]:
+    """The published manifest: which files exist, their size and row count."""
+    own = http is None
+    http = http or httpx.Client(timeout=60.0, follow_redirects=True)
+    try:
+        response = http.get(f"{base_url}/manifest.json")
+        response.raise_for_status()
+        manifest: dict[str, Any] = response.json()
+    finally:
+        if own:
+            http.close()
+    if manifest.get("format") != FORMAT_VERSION:
+        raise RuntimeError(
+            f"Unsupported archive format {manifest.get('format')}; upgrade the opet package."
+        )
+    return manifest
+
+
+#: Measured: the SQLite archive is ~11x the size of the compressed download.
+DISK_FACTOR = 11
+
+
+def describe_remote(manifest: dict[str, Any]) -> dict[str, Any]:
+    """Summary used to let users choose how much history to download."""
+    years = {
+        y: info for name, info in manifest["files"].items() if (y := _year_of(name)) is not None
+    }
+    base = sum(i["size"] for n, i in manifest["files"].items() if _year_of(n) is None)
+    first, last = min(years), max(years)
+
+    def option(from_year: int) -> dict[str, Any]:
+        size = base + sum(i["size"] for y, i in years.items() if y >= from_year)
+        return {
+            "from_year": from_year,
+            "download_mb": round(size / 1e6, 1),
+            "approx_disk_mb": round(size * DISK_FACTOR / 1e6),
+        }
+
+    return {
+        "first_date": ARCHIVE_START.isoformat(),
+        "years": f"{first}-{last}",
+        "generated_at": manifest.get("generated_at"),
+        "options": [
+            option(y) for y in sorted({first, *range(last - 15, last + 1, 5)}) if y >= first
+        ],
+    }
 
 
 def sync(
     archive: Archive | None = None,
     *,
+    from_year: int | None = None,
     base_url: str = DATA_URL,
     http: httpx.Client | None = None,
     progress: Progress | None = None,
 ) -> SyncResult:
     """Bring the local archive up to date with the published data files.
 
-    Only files whose SHA-256 differs from the last sync are downloaded.
+    ``from_year`` limits the download to that year and later. Without it the
+    current scope is kept (the full history for a new archive); a smaller
+    ``from_year`` than before extends the archive further back. Only files
+    whose SHA-256 differs from the last sync are downloaded.
     """
     archive = archive or Archive(default_path())
     own_client = http is None
     http = http or httpx.Client(timeout=120.0, follow_redirects=True)
     try:
-        response = http.get(f"{base_url}/manifest.json")
-        response.raise_for_status()
-        remote = response.json()
-        if remote.get("format") != FORMAT_VERSION:
-            raise RuntimeError(
-                f"Unsupported archive format {remote.get('format')}; upgrade the opet package."
-            )
+        remote = fetch_manifest(base_url, http)
         local_raw = archive.get_meta("manifest")
-        local_files = json.loads(local_raw)["files"] if local_raw else {}
+        local_files: dict[str, Any] = json.loads(local_raw)["files"] if local_raw else {}
+
+        current = archive.from_year()
+        if local_raw is None:  # new archive
+            target = from_year
+        elif from_year is None:  # keep the current scope
+            target = current
+        else:
+            target = None if current is None else min(current, from_year)
+        if target is not None and target <= ARCHIVE_START.year:
+            target = None
+
+        wanted = [
+            name
+            for name in _ordered(remote["files"])
+            if target is None or (_year_of(name) or target) >= target
+        ]
         downloaded: list[str] = []
-        for name in _ordered(remote["files"]):
+        for name in wanted:
             info = remote["files"][name]
             if local_files.get(name, {}).get("sha256") == info["sha256"]:
                 continue
@@ -696,15 +780,19 @@ def sync(
             data = file_response.content
             if hashlib.sha256(data).hexdigest() != info["sha256"]:
                 raise RuntimeError(f"Checksum mismatch for {name}")
+            if name == "districts.csv.gz":
+                # Commit the new scope together with the coverage marks.
+                archive.set_meta("from_year", str(target) if target else "")
             _import_file(archive, name, data)
             downloaded.append(name)
             # Record progress per file so an interrupted sync resumes.
             local_files[name] = info
             archive.set_meta("manifest", json.dumps({**remote, "files": local_files}))
-        archive.set_meta("manifest", json.dumps(remote))
+        archive.set_meta("from_year", str(target) if target else "")
         return SyncResult(
             downloaded=downloaded,
-            unchanged=len(remote["files"]) - len(downloaded),
+            unchanged=len(wanted) - len(downloaded),
+            from_year=target,
             manifest=remote,
         )
     finally:

@@ -8,7 +8,7 @@ import respx
 
 from opet import OpetClient
 from opet import archive as arc
-from opet.models import District
+from opet.models import District, PriceChange
 
 KADIKOY = District(
     code="034009", name="KADIKÖY", province_code=34, province_name="İSTANBUL ANADOLU"
@@ -81,7 +81,7 @@ def test_export_and_sync_roundtrip(tmp_path, client):
     assert len(first.downloaded) == 3
     assert second.downloaded == []
     assert route.call_count == calls_after_first + 1  # only manifest.json
-    assert consumer.covers("034009", dt.date(2018, 12, 31))
+    assert consumer.covers("034009", dt.date(2018, 1, 1), dt.date(2018, 12, 31))
     assert consumer.history("034009", dt.date(2018, 1, 1), dt.date(2018, 12, 31)) == (
         producer.history("034009", dt.date(2018, 1, 1), dt.date(2018, 12, 31))
     )
@@ -149,3 +149,54 @@ def test_verify_detects_a_wrong_price(tmp_path, client, monkeypatch):
     result = arc.verify(client, archive, samples=3, seed=1, delay=0, require_complete=False)
     assert not result.ok
     assert any("A100" in p and "9.99" in p for p in result.problems)
+
+
+def _serve_dir(out: Path):
+    def serve(request: httpx.Request) -> httpx.Response:
+        return httpx.Response(200, content=(out / request.url.path.rsplit("/", 1)[1]).read_bytes())
+
+    return serve
+
+
+def test_partial_sync_from_year_and_extend(tmp_path, client):
+    producer = _filled_archive(tmp_path, client)
+    old = PriceChange(
+        date=dt.date(2016, 5, 1),
+        product_code="A100",
+        product_name="Kurşunsuz Benzin 95",
+        amount=Decimal("4.50"),
+    )
+    producer.ingest("034009", [old])
+    out = tmp_path / "out"
+    arc.export(producer, out)
+
+    consumer = arc.Archive(tmp_path / "consumer.sqlite")
+    with respx.mock(base_url="https://data.example") as router:
+        router.get(path__regex=r"/.*").mock(side_effect=_serve_dir(out))
+        info = arc.describe_remote(arc.fetch_manifest("https://data.example"))
+        partial = arc.sync(consumer, from_year=2018, base_url="https://data.example")
+        assert "prices-2016.csv.gz" not in partial.downloaded
+        assert consumer.from_year() == 2018
+        assert consumer.covers("034009", dt.date(2018, 1, 1), dt.date(2018, 6, 1))
+        assert not consumer.covers("034009", dt.date(2016, 1, 1), dt.date(2018, 6, 1))
+
+        # A plain sync keeps the chosen scope ...
+        assert arc.sync(consumer, base_url="https://data.example").downloaded == []
+        assert consumer.from_year() == 2018
+        # ... and an earlier year extends it.
+        extended = arc.sync(consumer, from_year=2016, base_url="https://data.example")
+        assert extended.downloaded == ["prices-2016.csv.gz"]
+        assert consumer.from_year() == 2016
+
+    assert info["years"] == "2016-2018"
+    assert info["options"][0]["from_year"] == 2016
+
+
+def test_client_falls_back_before_partial_coverage(tmp_path, client, fake_opet):
+    archive = _filled_archive(tmp_path, client)
+    archive.set_meta("from_year", "2018")
+    with OpetClient(archive=archive) as local:
+        assert local.price_history("034009", "2018-02-01", "2018-03-01").source == "archive"
+        assert local.price_history("034009", "2017-12-01", "2018-03-01").source == "opet-api"
+        # As-of lookups need the three years before the date.
+        assert local.prices_on("034009", "2018-06-01").source == "opet-api"

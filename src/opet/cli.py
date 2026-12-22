@@ -234,16 +234,54 @@ def data() -> None:
 
 
 @data.command("sync")
+@click.option(
+    "--from-year",
+    type=int,
+    default=None,
+    help="Only download this year and later (see `opet data info`). "
+    "Default: keep the current scope; the full history for a new archive.",
+)
 @click.option("--url", default=None, help="Base URL of the published data files.")
 @_handle_errors
-def data_sync(url: str | None) -> None:
+def data_sync(from_year: int | None, url: str | None) -> None:
     """Download or update the local archive (only changed files are fetched)."""
     from opet import archive as arc
 
-    result = arc.sync(base_url=url or arc.DATA_URL, progress=lambda m: click.echo(m, err=True))
+    result = arc.sync(
+        from_year=from_year,
+        base_url=url or arc.DATA_URL,
+        progress=lambda m: click.echo(m, err=True),
+    )
+    scope = f"since {result.from_year}" if result.from_year else "full history since 2005"
     click.echo(
-        f"Archive up to date: {len(result.downloaded)} file(s) downloaded, "
+        f"Archive up to date ({scope}): {len(result.downloaded)} file(s) downloaded, "
         f"{result.unchanged} unchanged. ({arc.default_path()})"
+    )
+
+
+@data.command("info")
+@click.option("--url", default=None, help="Base URL of the published data files.")
+@_handle_errors
+def data_info(url: str | None) -> None:
+    """Show what can be downloaded and how big it is."""
+    from opet import archive as arc
+
+    info = arc.describe_remote(arc.fetch_manifest(url or arc.DATA_URL))
+    click.echo(
+        f"Published archive: {info['years']} (data since {info['first_date']}), "
+        f"generated {info['generated_at']}\n"
+    )
+    _table(
+        ["FROM YEAR", "DOWNLOAD", "ON DISK (approx.)", "COMMAND"],
+        [
+            [
+                str(o["from_year"]),
+                f"{o['download_mb']} MB",
+                f"{o['approx_disk_mb']} MB",
+                f"opet data sync --from-year {o['from_year']}",
+            ]
+            for o in info["options"]
+        ],
     )
 
 
