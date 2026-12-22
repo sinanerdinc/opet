@@ -1,10 +1,18 @@
-[![CI](https://github.com/sinanerdinc/opet/actions/workflows/ci.yml/badge.svg)](https://github.com/sinanerdinc/opet/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/opet.svg)](https://pypi.org/project/opet/)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sinanerdinc/opet/main/assets/logo.png" alt="opet logo" width="140">
+</p>
 
-# opet
+<h1 align="center">opet</h1>
 
-Current and historical fuel prices in Turkey from [Opet](https://www.opet.com.tr/), per
-district, as a Python library, a CLI, an HTTP API and an MCP server for AI assistants.
+<p align="center">
+  <a href="https://github.com/sinanerdinc/opet/actions/workflows/ci.yml"><img src="https://github.com/sinanerdinc/opet/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://pypi.org/project/opet/"><img src="https://img.shields.io/pypi/v/opet.svg" alt="PyPI"></a>
+</p>
+
+<p align="center">
+  Current and historical fuel prices in Turkey from <a href="https://www.opet.com.tr/">Opet</a>, per
+  district, as a Python library, a CLI, an HTTP API and an MCP server for AI assistants.
+</p>
 
 - Prices for **every district** (prices differ between districts of the same province).
 - **History back to September 2005**: every price change, or the prices in effect on any date.
@@ -41,7 +49,7 @@ A province can be given as a **plate code** (`34`), an **Opet code** (`934`) or 
 (`izmir`, `avrupa`). Opet splits Istanbul into two provinces:
 
 | Opet code | Name             |
-|-----------|------------------|
+| --------- | ---------------- |
 | 34        | İSTANBUL ANADOLU |
 | 934       | İSTANBUL AVRUPA  |
 
@@ -142,29 +150,29 @@ pandas, DuckDB or a spreadsheet.
 opet serve --port 8000     # needs opet[server]; docs at http://localhost:8000/docs
 ```
 
-| Endpoint | Description |
-|----------|-------------|
-| `GET /fuel/provinces` | Provinces |
-| `GET /fuel/provinces/{province}/districts` | Districts of a province |
-| `GET /fuel/prices/{province}?district=&product=` | Current prices |
-| `GET /fuel/history?district=&start=&end=&province=&product=` | Price changes in a range |
-| `GET /fuel/history/on/{date}?district=&province=&product=` | Prices in effect on a date |
-| `GET /fuel/last-update` | Date of Opet's last price update |
+| Endpoint                                                     | Description                      |
+| ------------------------------------------------------------ | -------------------------------- |
+| `GET /fuel/provinces`                                        | Provinces                        |
+| `GET /fuel/provinces/{province}/districts`                   | Districts of a province          |
+| `GET /fuel/prices/{province}?district=&product=`             | Current prices                   |
+| `GET /fuel/history?district=&start=&end=&province=&product=` | Price changes in a range         |
+| `GET /fuel/history/on/{date}?district=&province=&product=`   | Prices in effect on a date       |
+| `GET /fuel/last-update`                                      | Date of Opet's last price update |
 
 Errors: `404` unknown province/district, `422` invalid input, `502` Opet unreachable.
 
 ## MCP server
 
-Lets AI assistants (Claude, Cursor, …) answer questions such as *"What did diesel cost in
-Kadıköy in March 2018?"*.
+Lets AI assistants (Claude, Cursor, …) answer questions such as _"What did diesel cost in
+Kadıköy in March 2018?"_.
 
-| Tool | Description |
-|------|-------------|
-| `list_provinces`, `list_districts` | Provinces and districts |
-| `get_fuel_prices` | Current prices |
-| `get_price_history`, `get_prices_on_date` | History since 2005 |
-| `archive_status` | Local archive contents and download options (years, sizes) |
-| `sync_archive` | Download or refresh the local archive, optionally `from_year` |
+| Tool                                      | Description                                                   |
+| ----------------------------------------- | ------------------------------------------------------------- |
+| `list_provinces`, `list_districts`        | Provinces and districts                                       |
+| `get_fuel_prices`                         | Current prices                                                |
+| `get_price_history`, `get_prices_on_date` | History since 2005                                            |
+| `archive_status`                          | Local archive contents and download options (years, sizes)    |
+| `sync_archive`                            | Download or refresh the local archive, optionally `from_year` |
 
 Historical questions work without a local archive. When you ask several of them, the
 assistant can offer to download the archive: it shows that data goes back to 2005 and lets
